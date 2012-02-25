@@ -4,9 +4,9 @@
 
 * The Land Owner Tool will focus on the following user groups, in order of priority. (Brent 11/22/11)
 
-    Small Landowners (500 to 20,000 acres)
-    Resource Managers
-    Consultants
+>     Small Landowners (500 to 20,000 acres)
+>     Resource Managers
+>     Consultants
 
 * FVS for now - may swap out for FPS at a later date. - (meeting w/ Brent, Mike, Sam on 12/1/11)
 
