@@ -27,6 +27,9 @@ But most cases will want to specifiy much more detail at the stand level
     StandID,InvYr,Lat,Long,OrigYr,Aspect,Slope,Elev,BasalAf,InvStFap,BkptDbh,NumPlots,Nonstock,
     SampWt,PropStockSa,Dgtc,DiaPer,Hgtc,HtPer,MortPer,IndSpec,SiteIndex
 
-The **StandID**, **Inventory year**, **Basal Area factor** and **Num Plots** are the only fields that I can identify from the GNN database; _How many of the other fields are required and how can we populate them?_ 
+The **StandID**, **Inventory year**, **Basal Area factor** and **Num Plots** are the only fields that I can identify from the GNN database; _How many of the other fields are required and how can we populate them?_  It seems like many of the site characteristics like lat,lon,slope,aspect could be pulled from an example GNN pixel. Site index might be harder to figure out as I recall that FVS is sensitive to it.
 
-Once we get the query nailed down, it’s fairly straightforward to convert to FVS treelist files. 
+# Thoughts...
+Once we get the query nailed down, it’s fairly straightforward to convert to FVS treelist files.  However, we’ll need to think through how we approach the construction of these queries and how we should fill in the gaps mentioned above. It would be really helpful to know how/if anyone has taken GNN data and translated it to FVS. My impression is that the GNN db simply doesn’t provide enough info to run a G&Y model and must be supplemented with other info. 
+
+Any thoughts on how we should proceed? 
