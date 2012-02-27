@@ -33,3 +33,13 @@ The **StandID**, **Inventory year**, **Basal Area factor** and **Num Plots** are
 Once we get the query nailed down, it’s fairly straightforward to convert to FVS treelist files.  However, we’ll need to think through how we approach the construction of these queries and how we should fill in the gaps mentioned above. It would be really helpful to know how/if anyone has taken GNN data and translated it to FVS. My impression is that the GNN db simply doesn’t provide enough info to run a G&Y model and must be supplemented with other info. 
 
 Any thoughts on how we should proceed? 
+
+
+## Queries
+
+
+    SELECT TREE_LIVE.FCID, TREE_LIVE.PLTID, TREE_LIVE.LIVE_ID, TREE_LIVE.TREE_COUNT, 
+        TREE_LIVE.STATE AS ['TreeHistory'],     SPECIES_CLASS.SPP_SYMBOL, TREE_LIVE.DBH_CM, 
+        TREE_LIVE.HT_M, TREE_LIVE.STATE AS ['ICR']
+    FROM TREE_LIVE INNER JOIN SPECIES_CLASS ON TREE_LIVE.SPP_SYMBOL = SPECIES_CLASS.SPP_SYMBOL
+    WHERE (((TREE_LIVE.FCID)=79178 Or (TREE_LIVE.FCID)=20519));
