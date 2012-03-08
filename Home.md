@@ -1,1 +1,1 @@
-See [[Pages]] for full list
+See Pages for full list
