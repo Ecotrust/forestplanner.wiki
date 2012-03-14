@@ -1,0 +1,26 @@
+Handling aspects
+
+    $ gdaldem aspect elevation.tif aspect.tif
+    $ gdal_calc.py -A aspect.tif --calc "cos(radians(A))" --format "GTiff" --outfile cos_aspect.tif  
+    $ gdal_calc.py -A aspect.tif --calc "sin(radians(A))" --format "GTiff" --outfile sin_aspect.tif
+
+Python code to calculate true average aspect (`arctan2(sum(cos), sum(sin)`)
+```python
+import math
+
+# two cells, one facing NNW, the other NNE 
+aspects_deg = [357.0, 21.5]
+# mean aspect of 189.25 (S) is DEFINITELY NOT RIGHT
+
+# convert to radians 
+aspects_rad = [math.radians(x) for x in aspects_deg]
+cos = [math.sin(x) for x in aspects_rad]
+sin = [math.cos(x) for x in aspects_rad]
+
+avg_aspect_rad = math.atan2(sum(cos), sum(sin))
+avg_aspect_deg = math.degrees(avg_aspect_rad)
+print avg_aspect_deg
+#avg_aspect_deg == 9.25 .. CORRECT! 
+```
+
+
