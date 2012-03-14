@@ -11,11 +11,12 @@ Python code to calculate true average aspect (`arctan2(sum(cos), sum(sin)`)
 ```python
 import math
 
-# two cells, one facing NNW, the other NNE 
-#aspects_deg = [357.0, 21.5]
+# 9 cells, 3 facing NNW, the others NNE 
+# average should be roughly north
 aspects_deg = [357,357,358,45,21,13,55,28,24]
 aspects_deg = [float(x) for x in aspects_deg]
-# mean aspect of 189.25 (S) is DEFINITELY NOT RIGHT
+print sum(aspects_deg)/9.0
+# mean aspect of 139.7 (SE) is DEFINITELY NOT RIGHT
 
 # convert to radians 
 aspects_rad = [math.radians(x) for x in aspects_deg]
@@ -26,6 +27,5 @@ avg_aspect_rad = math.atan2(sum(cos), sum(sin))
 avg_aspect_deg = math.degrees(avg_aspect_rad)
 print avg_aspect_deg
 #avg_aspect_deg == 19.625 .. CORRECT! 
-
 ```
 
