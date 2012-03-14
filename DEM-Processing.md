@@ -5,6 +5,7 @@ Handling aspects
     $ gdal_calc.py -A aspect.tif --calc "sin(radians(A))" --format "GTiff" --outfile sin_aspect.tif
 
 http://forums.esri.com/Thread.asp?c=93&f=995&t=211300
+
 Python code to calculate true average aspect (`arctan2(sum(cos), sum(sin)`)
 ```python
 import math
