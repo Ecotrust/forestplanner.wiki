@@ -1,5 +1,9 @@
 outstanding issues and quandries...
 
+# Fundamental issues (the _really_ important stuff)
+
+* We are growing things at the GNN/FIA plot level. But a stand will consist of multiple GNN pixels. How do we get to stand-level growth; take the majority? the top-5 fcids? treat each pixel as a plot within the stand? 
+
 ## FVS 
 
 FVS scaling factors and multipliers might need to be employed ? 
