@@ -4,7 +4,7 @@ outstanding issues and quandries...
 
 * We are growing things at the GNN/FIA plot level. But a stand will consist of multiple GNN pixels. How do we get to stand-level growth; take the majority? the top-5 fcids? treat each pixel as a plot within the stand? 
 
-## FVS 
+### FVS 
 
 FVS scaling factors and multipliers might need to be employed ? 
 
@@ -18,12 +18,7 @@ Our managment actions need to consider natural regeneration as most variants do 
 
 How do we account for the differences between variants?
 
-## GIS
-
-Need to choose a projection... 
-
-## GNN
-
+### GNN
 
 HOW to related the species codes in GNN data to the 2-digit code used in FVS (Tree Species Code, can be the FVS alpha code, FIA code or USDA plant symbol.)........ perhaps use the SPP_SYMBOL field ?
 
@@ -34,8 +29,6 @@ How do we pick the regional ‘variant’- shapefile of regions?
 How do we build the tree list and stand list outside of the database? See Mike’s example?
 
 
-
-# Answered 
-
+# Already Answered 
 
 Does FVS work with WINE? Can we get it going with sh instead of .bat scripts? `Yes and Yes`
