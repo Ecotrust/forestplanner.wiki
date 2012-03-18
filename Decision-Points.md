@@ -14,6 +14,8 @@
 
 * Scheduler will not necessarily be used; give user choice to set own offsets (Mike, 2/24/12).. note this can be accomplished by setting the offsets to 0 for all
 
+* GIS data will be processed in the GNN albers projection. web map will be in mercator to leverage tilesets from google, et. al. - which also means that data for visualization, info queries and user-drawn shapes will be in mercator as well. The zonal stats portion will need to reproject from albers to mercator on the fly. (Matt,Jocelyne 3/12)
+
 * General workflow as show in wireframes on 3/16/12 is OKed (Mike, Ed, Matt, Jocelyne)
 
 * There will be no cruise compiler or tree/plot level data entered into the system for V1. GNN data will be used an all scenarios will be "pregrown". (Mike, 3/16)
