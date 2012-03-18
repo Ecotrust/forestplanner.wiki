@@ -12,4 +12,8 @@
 
 * Scheduler will be employed ala TREES process for the murdock tool - property level optimization. (Mike, 12/2/11)
 
-* Schedule will not necessarily be used; give user choice to set own offsets (Mike, 2/24/12)
+* Scheduler will not necessarily be used; give user choice to set own offsets (Mike, 2/24/12).. note this can be accomplished by setting the offsets to 0 for all
+
+* General workflow as show in wireframes on 3/16/12 is OKed (Mike, Ed, Matt, Jocelyne)
+
+* There will be no cruise compiler or tree/plot level data entered into the system for V1. GNN data will be used an all scenarios will be "pregrown". (Mike, 3/16)
