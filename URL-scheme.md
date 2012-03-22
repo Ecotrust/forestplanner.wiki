@@ -12,7 +12,7 @@ Of particular note are the multi generic links to the geojson representation of 
     }, 
 ```
 
-The alternate link for ForestProperty to grab all _stands_ associated with a given property
+The alternate link for ForestProperty to grab all _Stands_ associated with a given ForestProperty
 
 ```
         "alternate": [
@@ -25,6 +25,8 @@ The alternate link for ForestProperty to grab all _stands_ associated with a giv
         ], 
 ```
 
-A URL to GET all the properties associated with the user. User is determined through the django session. This one is *not* in the workspace doc as it is associated with the User which is not technically a feature class.
+An URL to get all the ForestProperties associated with the User. User is determined through the django session. This one is *not* in the workspace doc as it is associated with the User which is not technically a feature class.
 
-`/trees/user_property_list`
+```
+/trees/user_property_list
+```
