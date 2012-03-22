@@ -1,13 +1,30 @@
-Some of our workflow may need to go above and beyond the REST API provided by Madrona. Here's an outline of the revised URL scheme:
+The REST API can largely be provided by feature links; see http://murdock.labs.ecotrust.org/features/[user]/workspace-owner.json
 
-/properties/ `properties-initial or list`
+Of particular note are the multi generic links to the geojson representation of both stands and properties:
+```
+  "generic-links": [
+    {
+      "models": ["trees_stand", "trees_forestproperty"], 
+      "uri-template": "/features/generic-links/links/geojson/{uid+}/", 
+      "select": "multiple single", 
+      "rel": "alternate", 
+      "title": "GeoJSON"
+    }, 
+```
 
-/properties/create 
+The alternate link for ForestProperty to grab all _stands_ associated with a given property
 
-/properties/12/edit 
+```
+        "alternate": [
+          {
+            "uri-template": "/features/forestproperty/links/property-stands-geojson/{uid}/", 
+            "select": "single", 
+            "rel": "alternate", 
+            "title": "Property Stands GeoJSON"
+          }
+        ], 
+```
 
-/stands/ `stands-initial or list`
+A URL to GET all the properties associated with the user. User is determined through the django session. This one is *not* in the workspace doc as it is associated with the User which is not technically a feature class.
 
-/stands/create 
-
-/stands/12/edit 
+`/trees/user_property_list`
