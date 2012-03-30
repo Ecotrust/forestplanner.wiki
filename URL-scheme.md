@@ -1,3 +1,11 @@
+## Pages
+
+* `/` (home)
+* `/properties`
+* `/stands`
+* `/analysis`
+
+## REST API
 The REST API can largely be provided by feature links; see http://murdock.labs.ecotrust.org/features/[user]/workspace-owner.json
 
 Of particular note are the multi generic links to the geojson representation of both stands and properties:
