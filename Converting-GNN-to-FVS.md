@@ -43,3 +43,15 @@ Any thoughts on how we should proceed?
         TREE_LIVE.HT_M, TREE_LIVE.STATE AS ['ICR']
     FROM TREE_LIVE INNER JOIN SPECIES_CLASS ON TREE_LIVE.SPP_SYMBOL = SPECIES_CLASS.SPP_SYMBOL
     WHERE (((TREE_LIVE.FCID)=79178 Or (TREE_LIVE.FCID)=20519));
+
+## random notes
+
+* Fvs variant impute for property
+* Fia converter ... http://apps.fs.fed.us/fiadb-downloads/datamart.html
+* Is the Gnn data set ... Apropos for growth?
+* Add gnn data to the output , tree and stand detail for the stand 
+* Geo interface 
+* Staticmap for Murdock 
+* Start tile milling 
+* Linking fiadb with fcid?
+* Species crosswalk table
