@@ -1,3 +1,5 @@
+The big picture of how these will be used: Categorical data must be an exact match (i.e. they pre-filter  the potential selected plots). Numeric data can be matched with a kdtree approach (i.e. finding the nearest plot in n-dimensional attribute space)
+
 ## Categories
 
 There seem to be lots of categorical variables that overlap in purpose. The best appear to be:
