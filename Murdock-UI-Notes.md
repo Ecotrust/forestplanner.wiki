@@ -1,7 +1,10 @@
 ### Murdock UI Notes:
 Rather than create a ticket for every little thing we think of, let's keep a running list of UI notes here:
 
-* Loading stands has a lag but no 'waiting' message (one might think they lost their stands).
+* We need better error handling/reporting right now any errors just cause the app to go into a broken state 
+* refreshing takes you back to initial view 
+* Initial view should not say "no stands under mgmt" unless it actually gets a response from the server which indicates that. A better message might be some sort of "Please wait while we look up your stand information..." 
+* related: Loading stands has a lag but no 'waiting' message (one might think they lost their stands).
 * We need some sort of message/notification system that handles errors.
 * Round slope, aspect, etc and provide units. Can we make the rounding fault tolerant in case of nulls?
 * Selection/Editing on stands similar to geo/tabular properties selection. 
