@@ -15,3 +15,4 @@ Rather than create a ticket for every little thing we think of, let's keep a run
 * signin and register div id's duplicated on initial screen
 * extra closing div?
 * Think about minifying JS - COMPRESS_JS and COMPRESS_CSS
+* Flot.js ?
