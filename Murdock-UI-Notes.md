@@ -1,6 +1,7 @@
 ### Murdock UI Notes:
 Rather than create a ticket for every little thing we think of, let's keep a running list of UI notes here:
 
+* Test down to 1024 width screens (map overlaps table on small screens). Or do we want to support down to Ipad/Mobile size? Separate CSS for different devices?
 * We need better error handling/reporting right now any errors just cause the app to go into a broken state 
 * refreshing takes you back to initial view 
 * Initial view should not say "no stands under mgmt" unless it actually gets a response from the server which indicates that. A better message might be some sort of "Please wait while we look up your stand information..." 
