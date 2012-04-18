@@ -18,4 +18,3 @@ Rather than create a ticket for every little thing we think of, let's keep a run
 * extra closing div?
 * Think about minifying JS - COMPRESS_JS and COMPRESS_CSS
 * Flot.js ?
-* Not necessarily a UI issue but we need to validate geometries and kick back a validation error. We may want to rely on manipulators here. (**create ticket for this!**)
