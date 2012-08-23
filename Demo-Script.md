@@ -10,6 +10,7 @@
 ### 2. Manage properties
 
 * select
+* edit
 
 ### 3. Setup Stands
 
