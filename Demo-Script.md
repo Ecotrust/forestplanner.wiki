@@ -1,17 +1,17 @@
 # Land owner tools Demo
 
-### Explore the Map
+### 1. Explore the Map
 
 * Layers
 * Zoom
 * mouseover attributes
 * search
 
-### Manage properties
+### 2. Manage properties
 
 * select
 
-### Setup Stands
+### 3. Setup Stands
 
 * Add
 * Edit 
@@ -19,12 +19,12 @@
 * Upload
 * Add Riparian Buffers
 
-### Define scenarios
+### 4. Define scenarios
 
 * Apply Rx
 * Scheduler priorities (board feet, carbon?)
 
-### Compare scenarios
+### 5. Compare scenarios
 
 Graphs and maps over time:
 * harvest
