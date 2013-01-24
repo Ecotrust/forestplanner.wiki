@@ -9,6 +9,16 @@ Run Make_Qry_MP_FINAL_TREELIVE_SUMMARY > Tbl_MP_FINAL_TREELIVE_SUMMARY (which be
 a) pivoted method: run create_pivot.py and stuff crosstab in a db
 b) unpivoted: load flat table into postgres using load.sh and run query_stand_list.py
 
+## decide on size classes
+
+```
+
+CALC_DBH_CLASS: 
+IIF(DBH_IN < 2, 0, 
+	IIF( [DBH_IN] >= 50, 50, 
+		(Int(([DBH_IN]-2)/4)*4) + 2
+	))
+```
 
 ## TODO 
 * document unpivoted method
