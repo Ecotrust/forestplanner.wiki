@@ -1,3 +1,9 @@
+Four main considerations
+* How to preprocess data
+* How to import from the original data sources
+* How to create fixtures
+* How to load fixtures onto instances
+
 ## Rasters
 TODO
 
