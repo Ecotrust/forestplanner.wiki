@@ -1,8 +1,9 @@
 Four main considerations
-* How to preprocess data
-* How to import from the original data sources
-* How to create fixtures
-* How to load fixtures onto instances
+# How to preprocess data
+# How to import from the original data sources
+# How to create fixtures
+# How to load fixtures onto instances
+`python manage.py import_data` OR `fab dev install_data` 
 
 ## Rasters
 TODO
