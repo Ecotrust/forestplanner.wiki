@@ -1,8 +1,6 @@
 OTHER TODO
 * test on linode
 * webservice to provide the big data
-* editing env, sublimetext
-* fix media in dev mode
 
 TODO First, need to bootstrap the system by 
 * set up ssh access `scp ~/.ssh/id_rsa.pub user@example.com:/home/user/.ssh/uploaded_key.pub`
@@ -15,10 +13,7 @@ Puppet then proceeds to
 * Adds a standard user account
 * Sets up user accounts and file permissions exactly as the vagrant box
 
-Fabric; 
-* TODO three levels of server: dev(DEBUG, runserver), test(gunicorn), prod(gunicorn)
-* TODO local settings?
-* TODO run tests
+Test suite
 
 Vagrant:
 * TODO specify url
