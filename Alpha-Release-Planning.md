@@ -6,7 +6,7 @@ For the Alpha release in 16 weeks, we have an estimated 33 weeks of developer ef
 * Application logic: 9 weeks 
 * Infrastructure: 2 weeks
 
-URLS
+Detailed issue lists:
 * https://github.com/Ecotrust/land_owner_tools/issues?direction=asc&milestone=2&sort=updated&state=open
 * https://github.com/Ecotrust/growth-yield-batch/issues?milestone=1&state=open
 
