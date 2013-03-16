@@ -16,10 +16,12 @@ Get the land_owner_tools repo, and fire up the virtual dev environment
 ```
 
 Only two things are missing now:
+
 * the raster data (5+GB!). Though the app should function without it, it is basically required for any real testing or use; install with `fab dev install_data` and wait
 * the social auth keys. Not really required for local dev unless you want to test facebook/google logins; contact @perrygeo for fixture
 
 You should be able to access the following urls:
-http://localhost:8080 (app served by uwsgi/nginx)
-http://localhost:5555 (celery task monitoring)
-http://localhost:8000 (nothing... but it's recommended to use this for django's runserver while developing)
+
+* http://localhost:8080 (app served by uwsgi/nginx)
+* http://localhost:5555 (celery task monitoring)
+* http://localhost:8000 (nothing... but it's recommended to use this for django's runserver while developing)
