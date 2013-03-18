@@ -19,3 +19,13 @@
 * General workflow as show in wireframes on 3/16/12 is OKed (Mike, Ed, Matt, Jocelyne)
 
 * There will be no cruise compiler or tree/plot level data entered into the system for V1. GNN data will be used and all scenarios will be "pregrown". (Mike, 3/16)
+
+>> Hierarchy of collections:
+>> ForestProperty
+>>   * Scenario
+>>     - ScenarioStands
+>>     - MyRx
+>>   * Strata
+>>     - Stand (implied by FK)
+>> Spatial Constraints
+>> Rx
