@@ -26,4 +26,4 @@ You should be able to access the following urls:
 * http://localhost:5555 (celery task monitoring)
 * http://localhost:8000 (nothing... but it's recommended to use this for django's runserver while developing)
 
-You can get by with editing your local checkout of the code, running `fab dev runserver` and other fabric commands. But sometimes it's necessary to get to the guest box's shell. Use `vagrant ssh` or `ssh -P 2222 vagrant@localhost` (password is `vagrant`)
+You can get by with editing your local checkout of the code, running `fab dev runserver` and other fabric commands. But sometimes it's necessary to get to the guest box's shell. Use `vagrant ssh` or `ssh -P 2222 vagrant@localhost` 
