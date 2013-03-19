@@ -17,7 +17,7 @@ Get the land_owner_tools repo, and fire up the virtual dev environment
 
 Only two things are missing now:
 
-* the raster data (5+GB!). Though the app should function without it, it is basically required for any real testing or use; install with `fab dev install_data` and wait
+* the raster data (2+GB). Though the app might function marginally without it, it is basically required for any real testing or use; install with `fab dev import_data` and wait...
 * the social auth keys. Not really required for local dev unless you want to test facebook/google logins; contact @perrygeo for fixture
 
 You should be able to access the following urls:
