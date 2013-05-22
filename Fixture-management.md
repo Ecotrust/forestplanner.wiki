@@ -1,6 +1,6 @@
 This app relies on a lot of pre-loaded data, much of it required for basic operation.
 
-### Fixtures installed with import_data command:
+### Model with fixtures installed with import_data command:
   * RasterDataset 
   * IdbSummary
   * County
@@ -8,12 +8,12 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * ConditionVariantLookup
   * TreeliveSummary
  
-### Fixtures installed with initial_data.json [1]:
+### Model with fixtures installed with initial_data.json [1]:
   * FVSVariant
   * Rx
 
-### Fixtures installed manually:
-  * SpatialConstraint (not required)
+### Models with fixtures installed manually:
+  * SpatialConstraint (not currently required in Alpha)
   * FVSAggregate (documented in models.py)
 
 
