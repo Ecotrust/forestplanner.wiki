@@ -1,1 +1,22 @@
-See Pages for full list
+_Loosely-organized documentation on the structure of the code, decisions that were made, etc._
+
+### Data
+
+* [[Fixture Management]]
+* [[ DEM Processing ]]
+
+### Forest data analysis
+
+*  [[FVS parsing notes apr 23 2013]]
+* [[Stand list query]]
+* [[Stand Lists]]
+
+### Deployment
+
+ * Most deployment docs are in private documents
+ * [[Deploying the Virtual Dev Environment]]
+ * [[Deployment ideas]]
+
+### Old but maybe useful
+
+* [[ GNN Attributes of Interest ]] (not using GNN as heavily anymore)
