@@ -1,3 +1,5 @@
+See scripts/process_dems.sh
+
 Handling aspects
 
     $ gdaldem aspect elevation.tif aspect.tif
