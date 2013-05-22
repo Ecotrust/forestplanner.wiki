@@ -1,6 +1,6 @@
 This app relies on a lot of pre-loaded data, much of it required for basic operation.
 
-### Model with fixtures installed with import_data command:
+### Models with fixtures installed with import_data command:
   * RasterDataset 
   * IdbSummary
   * County
@@ -8,7 +8,7 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * ConditionVariantLookup
   * TreeliveSummary
  
-### Model with fixtures installed with initial_data.json [1]:
+### Models with fixtures installed with initial_data.json [1]:
   * FVSVariant
   * Rx
 
