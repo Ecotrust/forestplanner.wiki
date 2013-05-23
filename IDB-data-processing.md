@@ -1,0 +1,34 @@
+
+MAKE_Qry_MP_BASE > Tbl_MP_Base >
+MAKE_Qry_MP_BASE_TREESUMMARY > Tbl_MP_BASE_TREESUMMARY >
+The final IdbSummary table (one row per condition)
+
+MAKE_TREELIVE_SUMMARY_STEP1 > Tbl_MP_TREELIVE_SUMMARY_SPECIESSIZECLS
+MAKE_TREELIVE_SUMMARY_STEP2 > Tbl_MP_FINAL_TREELIVE_SUMMARY >
+The final TreeliveSummary table (multiple rows for each species-size class in each condition)
+
+## Potential check_integrity errors
+```
+* trees_conditionvariantlookup has 507 cond_id that are NOT in treelive_summary.
+  ### implication is that we are growing 507 more conditions than necessary (not in treelive == never matched)
+  [2057, 2061, 32788, 32789, '...']
+```
+
+#### Explanation: 
+Tbl_MP_BASE_TREESUMMARY contains 507 records that have AvgOfTpa = 0, etc. 
+These records don't exist in the idb tree_live database BUT they do exist in 
+the gnn sppsz_attr_all table. Hmm. 
+
+#### Solution is to remove them from conditionvariantlookup and from the fvsbatch runs, If not worst that can happen is extra plots get run that will never get matched.
+
+TODO: Confirm that this doesn't affect anything that Dave is doing. There shouldn't be any way to generate treelists from them unless Dave is using some other database or not using the lookups.
+
+TODO: cross reference WC file names with lookup 
+
+
+```
+* trees_conditionvariantlookup is missing 6532 cond_id that are found in treelive_summary.
+   [3174, 3762, 36762, 36764, '...']
+```
+
+Not a big deal... nearest neighbor match does a join with the lookup anyway so there is no chance of a condition showing up as a match without a corresponding fvs run. 
