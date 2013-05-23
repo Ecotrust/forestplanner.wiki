@@ -10,6 +10,8 @@ The final TreeliveSummary table (multiple rows for each species-size class in ea
 ```
 * trees_conditionvariantlookup has 507 cond_id that are NOT in treelive_summary.
   [2057, 2061, 32788, 32789, '...']
+* trees_fvsaggregate has 507 cond that are NOT in treelive_summary.
+  [115101, 99301, '...']
 ```
 The implication is that we are growing 507 more conditions than necessary (not in treelive == never matched). `Tbl_MP_BASE_TREESUMMARY` contains 507 records that have AvgOfTpa = 0, etc. 
 These records don't exist in the idb tree_live database BUT they do exist in 
@@ -32,3 +34,17 @@ TODO: cross reference WC file names with lookup
 ```
 
 Might not big deal... nearest neighbor match does a join with the lookup anyway so there is no chance of a condition showing up as a match without a corresponding fvs run. Still, it raises the issue of how the `Tbl_MP_BASE_TREESUMMARY` can be so far off the tree_live table.
+
+
+```
+* trees_fvsaggregate has X cond that are NOT in trees_conditionvariantlookup.
+  [115101, 99301, '...']
+* trees_fvsaggregate is missing X cond that are found in trees_conditionvariantlookup.
+  [32768, 32769, 32770, 32771, '...']
+* trees_fvsaggregate has 2 cond that are NOT in idb_summary.
+  [115101, 99301, '...']
+* trees_fvsaggregate is missing X cond that are found in idb_summary.
+  [32768, 32769, 32770, 32771, '...']
+```
+**Error** We should always grow exactly the same conditions as defined by the condition lookup (idbsummary also being used to create the condition lookup).
+
