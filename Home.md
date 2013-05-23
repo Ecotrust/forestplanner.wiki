@@ -8,6 +8,7 @@ _Loosely-organized documentation on the structure of the code, decisions that we
 ### Forest data analysis
 
 * [[FVS parsing notes apr 23 2013]]
+* [[IDB data processing]]
 * [[Stand Lists]]
 * [[TREES Process]] 
 
