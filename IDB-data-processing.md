@@ -25,6 +25,10 @@ TODO: cross reference WC file names with lookup
 ```
 * trees_conditionvariantlookup is missing 6532 cond_id that are found in treelive_summary.
    [3174, 3762, 36762, 36764, '...']
+
+* trees_fvsaggregate is missing 6532 cond that are found in treelive_summary.
+  [1, 3, 7, 8, '...']
+
 ```
 
 Might not big deal... nearest neighbor match does a join with the lookup anyway so there is no chance of a condition showing up as a match without a corresponding fvs run. Still, it raises the issue of how the `Tbl_MP_BASE_TREESUMMARY` can be so far off the tree_live table.
