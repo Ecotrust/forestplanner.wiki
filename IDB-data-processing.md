@@ -1,10 +1,13 @@
+The final IdbSummary table (one row per condition)
+```
 MAKE_Qry_MP_BASE > Tbl_MP_Base >
 MAKE_Qry_MP_BASE_TREESUMMARY > Tbl_MP_BASE_TREESUMMARY >
-The final IdbSummary table (one row per condition)
-
+```
+The final TreeliveSummary table (multiple rows for each species-size class in each condition)
+```
 MAKE_TREELIVE_SUMMARY_STEP1 > Tbl_MP_TREELIVE_SUMMARY_SPECIESSIZECLS
 MAKE_TREELIVE_SUMMARY_STEP2 > Tbl_MP_FINAL_TREELIVE_SUMMARY >
-The final TreeliveSummary table (multiple rows for each species-size class in each condition)
+```
 
 ## Potential check_integrity errors
 ```
