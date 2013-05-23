@@ -57,4 +57,4 @@ The grow only rx is assumed to be __1 and grow only doesn't show up in the decis
 ```
 Rx with type CI (Conventional, Even-aged, Short rotation) doesn't exist in Inland California and Southern Cascades (CA) but should according to RX_TYPE_CHOICES
 ```
-`RX_TYPE_CHOICES` defines the typed rxs created by default. This one will just be **ignored **when myrxs are automatically created.
+`RX_TYPE_CHOICES` defines the typed rxs created by default. This one will just be **ignored** when myrxs are automatically created.
