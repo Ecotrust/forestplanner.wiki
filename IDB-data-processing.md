@@ -17,7 +17,7 @@ The implication is that we are growing 507 more conditions than necessary (not i
 These records don't exist in the idb tree_live database BUT they do exist in 
 the gnn sppsz_attr_all table. Hmm. 
 
-Solution is to remove them from conditionvariantlookup and from the fvsbatch runs, If not worst that can happen is extra plots get run that will never get matched.
+Solution is to remove them from conditionvariantlookup and from the fvsbatch runs, If not worst that can happen is **extra plots got run** that will never get matched.
 
 TODO: Confirm that this doesn't affect anything that Dave is doing. There shouldn't be any way to generate treelists from them unless Dave is using some other database or not using the lookups.
 
@@ -33,7 +33,7 @@ TODO: cross reference WC file names with lookup
 
 ```
 
-Might not big deal... nearest neighbor match does a join with the lookup anyway so there is no chance of a condition showing up as a match without a corresponding fvs run. Still, it raises the issue of how the `Tbl_MP_BASE_TREESUMMARY` can be so far off the tree_live table.
+Might not big deal... nearest neighbor match does a join with the lookup anyway so there is no chance of a condition showing up as a match without a corresponding fvs run. Still, it raises the issue of how the `Tbl_MP_BASE_TREESUMMARY` can be so far off the tree_live table. Might indicate that **we didn't grow all the possible plots**
 
 
 ```
