@@ -27,4 +27,4 @@ TODO: cross reference WC file names with lookup
    [3174, 3762, 36762, 36764, '...']
 ```
 
-Not a big deal... nearest neighbor match does a join with the lookup anyway so there is no chance of a condition showing up as a match without a corresponding fvs run. 
+Might not big deal... nearest neighbor match does a join with the lookup anyway so there is no chance of a condition showing up as a match without a corresponding fvs run. Still, it raises the issue of how the `Tbl_MP_BASE_TREESUMMARY` can be so far off the tree_live table.
