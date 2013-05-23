@@ -48,3 +48,13 @@ Might not big deal... nearest neighbor match does a join with the lookup anyway 
 ```
 **Error** We should always grow exactly the same conditions as defined by the condition lookup (idbsummary also being used to create the condition lookup).
 
+
+```
+Rx PN1 is not referenced in any variant's decision_tree_xml
+```
+The grow only rx is assumed to be __1 and grow only doesn't show up in the decision tree as it is **created automatically** by default. 
+
+```
+Rx with type CI (Conventional, Even-aged, Short rotation) doesn't exist in Inland California and Southern Cascades (CA) but should according to RX_TYPE_CHOICES
+```
+`RX_TYPE_CHOICES` defines the typed rxs created by default. This one will just be **ignored **when myrxs are automatically created.
