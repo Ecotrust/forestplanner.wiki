@@ -70,7 +70,7 @@ DELETE FROM trees_fvsaggregate;
 DELETE FROM trees_conditionvariantlookup;
 ```
 
-* `run manage.py import_data`
+* run `manage.py import_data`
 
 
 * TODO 
