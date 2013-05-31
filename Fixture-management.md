@@ -62,11 +62,13 @@ fgrep -o , merged.csv | wc -l  # 3241792
 
 * delete old records
 
-    sudo su postgres
-    psql -d forestplanner
+```
+sudo su postgres
+psql -d forestplanner
     
-    DELETE FROM trees_fvsaggregate;
-    DELETE FROM trees_conditionvariantlookup;
+DELETE FROM trees_fvsaggregate;
+DELETE FROM trees_conditionvariantlookup;
+```
 
 * `run manage.py import_data`
 
