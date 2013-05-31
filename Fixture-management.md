@@ -19,6 +19,7 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
 0. Run fvsbatch
 
 IF schema / parsing has changed
+
 ```
 1. manually run extract.py on a single untarred .bz directory.
 2. copy model defn 
@@ -48,7 +49,7 @@ ELSE
 
 5c. make sure number of columns matches expected
 
- ```
+```
    # find number of commas
     fgrep -o , merged.csv | wc -l  # 3241792
     # should be exactly divisible by number of rows (eg. 3241792 %  50653 == 0)
