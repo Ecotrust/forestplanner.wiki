@@ -1,6 +1,21 @@
 Beyond what django does automatically, we create these indexes:
 
 
+# Nearest neighbor queries
+
+These seem to make the candidate lookups faster
+```
+CREATE INDEX idx_trees_conditionvariantlookup_variant_code ON trees_conditionvariantlookup (variant_code);
+CREATE INDEX idx_treelive_summary_test ON treelive_summary (fia_forest_type_name, pct_of_totalba, calc_dbh_class);
+```
+
+But these don't possibily due to the NOT IN clause on fia_forest_type_name?
+```
+CREATE INDEX idx_treelive_summary_test ON treelive_summary (fia_forest_type_name, pct_of_totalba, calc_dbh_class);
+CREATE INDEX idx_treelive_summary_fia_forest_type_name ON treelive_summary (fia_forest_type_name);
+CREATE INDEX idx_treelive_summary_pct_of_totalba ON treelive_summary (pct_of_totalba);
+```
+
 # Metrics queries
 #### For where clauses
 ``` 
