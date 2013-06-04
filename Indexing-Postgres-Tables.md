@@ -19,7 +19,7 @@ Beyond what django does automatically, we create these indexes:
         CREATE INDEX idx_trees_scenariostand_offset ON trees_scenariostand ("offset");
 ```
 
-This really doesnt seem to improve anything on the medium-sized table, so lets just drop the indexes.
+This really doesnt seem to improve anything on the medium-sized table, so lets just drop the indexes. Revisit this when we load the full dataset.
 ```
 DROP INDEX idx_trees_scenariostand_cond_id;
 DROP INDEX idx_trees_scenariostand_rx_internal_num;
