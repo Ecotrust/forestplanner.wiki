@@ -25,6 +25,7 @@ IF schema / parsing has changed
 2. copy model defn 
 3. schemamigration 
 4. migrate 
+5. alter postgres COPY in import_data to match schema
 ```
 
 ELSE
@@ -91,10 +92,20 @@ DELETE FROM trees_conditionvariantlookup;
 
 * TODO 
 inspect & QC after loading in database
-move fvsaggregate.csv up to ninkasi (zipped?)
+TODO create/backup/distribute fixtures & move fvsaggregate.csv up to ninkasi (zipped?)
 profile queries and optimize indices
 
-
+7. Current indicies
+```
+        -- not sure which of thse are helpful or not, need to do some EXPLAIN ANALYZEs on real data
+        CREATE INDEX idx_trees_fvsaggregate_cond ON trees_fvsaggregate (cond);
+        CREATE INDEX idx_trees_fvsaggregate_rx ON trees_fvsaggregate (rx);
+        CREATE INDEX idx_trees_fvsaggregate_"offset" ON trees_fvsaggregate ("offset");
+        CREATE INDEX idx_trees_fvsaggregate_site ON trees_fvsaggregate (site);
+        CREATE INDEX idx_trees_fvsaggregate_var ON trees_fvsaggregate (var);
+        CREATE INDEX idx_trees_fvsaggregate_year ON trees_fvsaggregate (year);
+        CREATE INDEX idx_trees_fvsaggregate_site_var ON trees_fvsaggregate (site, var);
+```
 
 ## Notes
 
