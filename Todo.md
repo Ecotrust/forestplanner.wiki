@@ -11,8 +11,7 @@ Currently we've got:
 ```
 celeryflower-passwords.template:1:user:RICJv6VGl05xQ:TODO this is 'pass', CHANGEME!!!
 idb_import/treelive_summary/unpivoted/local_util.py:152:            input_params[attr] = 100.0 #TODO don't assume 100%
-lot/templates/common/manage_strata.html:839:                                                    app.strata.colorMap[self.attributes.uid] = self.color(
-);      //TODO: app.strata.colorMap['undefined'] is being set. This should probably be fixed
+lot/templates/common/manage_strata.html:839:                                                    app.strata.colorMap[self.attributes.uid] = self.color();      //TODO: app.strata.colorMap['undefined'] is being set. This should probably be fixed
 lot/templates/common/manage_strata.html:909:                                                    // @TODO not yet sure why this is needed. Map was hidd
 en in OG Stand UI via the same KO mechanism (!activeStratum)
 lot/trees/management/commands/check_integrity.py:104:        # TODO - do we check this here? This could be a separate issue...
