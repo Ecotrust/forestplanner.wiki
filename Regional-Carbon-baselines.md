@@ -2,11 +2,11 @@ I’ve saved a table (and pasted it below) with the values we should use for eac
 
 ```
 FVS/Ecoregion	FVS Variant Code	Location	CAR Assessment Area	Site Class	BF/ac	BA (ft2/ac)	AGL tCO2e/ac	AGL tC/ac
-West-side Cascades	WC	OR & WA Cascades	Northwest Cascade Mixed Conifer	High	17,266	121                        118	32.1
-Klamath Mountains	KM	Klamath Mountains	Southern Cascade Mixed Conifer	Low	9,514	110	86	23.6
-Coast Range	        PN	OR & WA Coast	        Northwest Coast Range Forest	High	21,493	139	141	38.6
-Blue Mountains	        BM	Blue Mountains	        Blue Mountain Mixed Conifer	Low	4,417	61	38	10.4
-Southern Oregon	        CA	Central & S OR	        Eastern Cascade Mixed Conifer	Low	6,083	74	48	13.2
-East-side Cascades	EC	N OR and E WA	        Eastern Cascade Mixed Conifer	Low	6,083	74	48	13.2
+West-side Cascades	WC	OR & WA Cascades	Northwest Cascade Mixed Conifer	High	17,266	121        118	32.1
+Klamath Mountains	KM	Klamath Mountains	Southern Cascade Mixed Conifer	Low	9,514	110       	86	23.6
+Coast Range	        PN	OR & WA Coast	        Northwest Coast Range Forest	High	21,493	139       	141	38.6
+Blue Mountains	        BM	Blue Mountains	        Blue Mountain Mixed Conifer	Low	4,417	61       	38	10.4
+Southern Oregon	        CA	Central & S OR	        Eastern Cascade Mixed Conifer	Low	6,083	74       	48	13.2
+East-side Cascades	EC	N OR and E WA	        Eastern Cascade Mixed Conifer	Low	6,083	74       	48	13.2
 ```
                                                                                                                                                                                                                                                          
