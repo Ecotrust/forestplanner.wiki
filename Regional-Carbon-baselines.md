@@ -6,7 +6,7 @@ West-side Cascades	WC	OR & WA Cascades	Northwest Cascade Mixed Conifer	High	17,2
 Klamath Mountains	KM	Klamath Mountains	Southern Cascade Mixed Conifer	Low	9,514	110       	86	       23.6
 Coast Range	        PN	OR & WA Coast	        Northwest Coast Range Forest	High	21,493	139       	141       	38.6
 Blue Mountains	        BM	Blue Mountains	        Blue Mountain Mixed Conifer	Low	4,417	61       	38       	10.4
-Southern Oregon	        CA	Central & S OR	        Eastern Cascade Mixed Conifer	Low	6,083	74       	48               	13.2
-East-side Cascades	EC	N OR and E WA	        Eastern Cascade Mixed Conifer	Low	6,083	74       	48	13.2
+Southern Oregon	        CA	Central & S OR	        Eastern Cascade Mixed Conifer	Low	6,083	74       	48              13.2
+East-side Cascades	EC	N OR and E WA	        Eastern Cascade Mixed Conifer	Low	6,083	74       	48	        13.2
 ```
                                                                                                                                                                                                                                                          
