@@ -75,19 +75,28 @@ DELETE FROM trees_conditionvariantlookup;
 
 * after data is imported, datamigration is likely necessary:
 
+whenever fake_scenariostands changes:
 ```
-    whenever fake_scenariostands changes:
-      from trees.models import Scenario
-      from trees.utils import fake_scenariostands
-      for scenario in Scenario.objects.all():
-        try:
-          fake_scenariostands(scenario)
-        except:
-          pass
-    when conditionvariantlookup changes (ie when fvsaggregate is updated):
-        rerun impute_nearest_neighbor task on all existing stands
-        python manage.py clear_cache
-        (i.e. for stand in stands: stand.cond_id = None; stand.save())
+# Step 1: python manage.py clear_cache
+
+from trees.models import Scenario, Stand, ScenarioNotRunnable
+from trees.utils import fake_scenariostands
+
+# Step 2: rerun impute_nearest_neighbor task on all existing stands
+for stand in Stand.objects.all():
+    stand.cond_id = None
+    stand.save()
+
+# Step 3... wait for it....
+for scenario in Scenario.objects.all():
+    print "-" * 80
+    print scenario, scenario.name
+    try:
+        fake_scenariostands(scenario)
+        scenario.run()
+    except ScenarioNotRunnable:
+        pass
+
 ```
 
 * TODO 
