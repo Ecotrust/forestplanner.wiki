@@ -87,6 +87,12 @@ for stand in Stand.objects.all():
     stand.cond_id = None
     stand.save()
 
+# THIS SHOULD NOT BE NECESSARY, but a quick way to assign cond_ids for those stands that nearest neighbor failed.
+for stand in Stand.objects.all():
+    if not stand.cond_id:
+      stand.cond_id = random.choice([27707,29413,7224])
+      stand.save()
+
 # Step 3... wait for it....
 for scenario in Scenario.objects.all():
     print "-" * 80
