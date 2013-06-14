@@ -1,3 +1,18 @@
+### July work
+
+* Cost model
+
+### Aug work
+
+* Respond to user feedback re: _user interface_
+
+### Sept work
+
+* documentation
+* help/tutorial
+
+### Future work
+
 * Profile and optimize performance
 * Topological correctness
 * exports
@@ -5,18 +20,15 @@
 * scheduler
 * carbon optimization in scheduler
 * market opportunities
-* cost model
 * revenue model
 * asynchronous tracking/updating
-* spatial constraints automatically interesected
+* spatial constraints automatically intersected
 * testing
 * utfgrid/coordinates mouse interactivity
 * https
-* documentation
-* help/tutorial
 * layer manager
 
-### Maintenance that must be integrated with above stories
+## Maintenance that must be integrated with above stories
 * Code linting (asserting formatting standards, clean up comments, etc)
 * Code maintenance (leave the code cleaner than the last iteration)
 * Minor refactoring (as necessary to support user stories)
