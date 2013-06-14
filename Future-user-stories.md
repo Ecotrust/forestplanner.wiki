@@ -31,4 +31,5 @@
 * Maintaining tickets
 * Planning the next release cycle
 * Publicizing and announcing releases
+* Dependency version management
 * Data migrations to ensure data integrity across versions
