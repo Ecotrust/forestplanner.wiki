@@ -44,4 +44,5 @@
 * Planning the next release cycle
 * Publicizing and announcing releases
 * Dependency version management
+* Communicating work to peers, maintaining professional relationships
 * Data migrations to ensure data integrity across versions
