@@ -1,7 +1,9 @@
 _Loosely-organized documentation on the structure of the code, decisions that were made, etc._
 
-[[ User interface notes for Alpha ]]
-[[ Future user stories ]]
+### Planning
+
+*[[ User interface notes for Alpha ]]
+*[[ Future user stories ]]
 
 ### Data
 
