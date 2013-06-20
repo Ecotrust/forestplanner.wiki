@@ -106,6 +106,8 @@
 * selected scenario
 * normalize by area for time maps
 * click/hover for value
+* cut type
+* rxs
 
 # Future interface
 
