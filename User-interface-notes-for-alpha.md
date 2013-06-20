@@ -1,5 +1,5 @@
 # Properties
-* Rm manage your properties
+* ~~Rm manage your properties~~
 * no dropdown, strata-style list
 * zoom in to default selected property
 * rm "Number of Stands"
@@ -63,7 +63,7 @@
 
 ## Stands
 * remove pagination
-* "cancel" when digitizing should say "finish"
+* "cancel" when digitizing should say "finish" -- Was this for the 'Confirm Stand Boundaries' view? If so, it will also need to save the last stand first. If not, which view? --wm
 
 ## Scenarios
 * timemap slider layer disintegrates at low screen resolutions
