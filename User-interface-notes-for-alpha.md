@@ -87,12 +87,12 @@
 * Please REVIEW and Edit
 
 ## Navigation & general workflow
-* Button sizes differ 
-* navigation methods are inconsistent b/t pages
-* property name should always be visible
-* back to properties from strata -> selects wrong property
-* back to properties from strata -> duplicate properties appear in list
-* back to properties from scenario -> charts are still visible below map
+* ~~Button sizes differ ~~
+* ~~navigation methods are inconsistent b/t pages~~
+* ~~property name should always be visible~~
+* ~~back to properties from strata -> selects wrong property~~
+* ~~back to properties from strata -> duplicate properties appear in list~~
+* ~~back to properties from scenario -> charts are still visible below map~~
 
 # graphs
 * units and text
