@@ -96,14 +96,20 @@
 
 # graphs
 * units and text
-* commas on 
-* custom graphs for cumulative harvest
-* mbf for harvested
+* commas on long numbers
+* custom graphs for *cumulative harvest*
+* *mbft* for harvested
 * acres of spotted owl habitat
+* stacked bar chart
 
+# time maps
+* selected scenario
+* normalize by area for time maps
+* click/hover for value
 
 # Future interface
 
 layer manager
 clipping and stand validation
 async communication
+
