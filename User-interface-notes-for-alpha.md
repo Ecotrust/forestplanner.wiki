@@ -9,7 +9,7 @@
 * selected property should be styled
 * clicking property should select
 
-* info for each step
+* info for each step in place 
 * tooltips for 
 
 
@@ -59,7 +59,7 @@
 * info message for 
 * unselected stands get the color of the latest stand
 * Nearest neighbor  - less strict, more warnings
-* after hitting 3 or 3 .. message to more on 
+* after hitting 3 or 3 .. message to more on next step
 
 ## Stands
 * remove pagination
@@ -67,6 +67,24 @@
 
 ## Scenarios
 * timemap slider layer disintegrates at low screen resolutions
+* add stream buffers
+* remove critical habitat, critical stream, protected, soil
+* rename "Critical Habitat to Public Lands Critical habitat"
+
+## sceanario creation
+* less verbose 
+* create rx decision text too big.
+* remember answer, not question: question
+* rewrite decision trees to not say "yes" but "precomm thin"
+* clear seperation b/t cancel scenario and cancel rx
+* next step and cancel scenario button should be together
+* Spell out "Apply" like strata
+* Modal for 
+* THere is no remainder! Warn. 
+* break down step 3 stand count by Rx
+* define default rx as Grow only
+* if we're in need vegeations type, highlight
+* Please REVIEW and Edit
 
 ## Navigation & general workflow
 * Button sizes differ 
@@ -75,6 +93,13 @@
 * back to properties from strata -> selects wrong property
 * back to properties from strata -> duplicate properties appear in list
 * back to properties from scenario -> charts are still visible below map
+
+# graphs
+* units and text
+* commas on 
+* custom graphs for cumulative harvest
+* mbf for harvested
+* acres of spotted owl habitat
 
 
 # Future interface
