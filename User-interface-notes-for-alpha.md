@@ -65,7 +65,7 @@
 * rename "Critical Habitat to Public Lands Critical habitat"
 
 ## Scenario creation
-* less verbose 
+* ~~less verbose~~
 * create rx decision text too big.
 * remember answer, not question: question
 * rewrite decision trees to not say "yes" but "precomm thin"
