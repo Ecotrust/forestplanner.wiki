@@ -16,7 +16,7 @@
 
 ## Map styling
 * ~~stand boundaries are too thin~~
-* property vs stand bnd (?? -wm)
+* differentiate property outline from stand boundary
 * ~~stands should be semi-transparent to differentiate from empty space~~ 
 * selected property should be styled
 
