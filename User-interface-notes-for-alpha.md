@@ -71,7 +71,7 @@
 * ~~next step and cancel scenario button should be together~~
 * ~~Spell out "Apply" like strata~~
 * ~~Modal for edit and add new Rx (not actually modal but close in theory~~
-* ~~There is no remainder! Warn. ~~
+* ~~ only show if there is remainder ~~
 * break down step 3 stand count by Rx
 * ~~define default rx as Grow only~~
 * if stands need vegetation type applied in the scenario step, highlight step 3
