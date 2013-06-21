@@ -1,6 +1,6 @@
 ## quick fixes
-* rm "Number of Stands"
-* ~~ are you sure you want to delete THIS stand ~~
+* ~~rm "Number of Stands" (still there but hidden behind 'dev more' in case we need it)~~
+* ~~are you sure you want to delete THIS stand~~
 
 ## Properties
 * ~~Rm manage your properties~~
