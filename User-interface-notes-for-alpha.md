@@ -69,10 +69,9 @@
 * ~~Spell out "Apply" like strata~~
 * ~~Modal for edit and add new Rx (not actually modal but close in theory~~
 * ~~only show if there is remainder~~
-* break down step 3 stand count by Rx
+* break down step 3 summary/stand count by Rx
 * ~~define default rx as Grow only~~
 * if stands need vegetation type applied in the scenario step, highlight step 3
-* Please REVIEW and Edit
 
 ## Navigation & general workflow
 * ~~Button sizes differ ~~
@@ -87,8 +86,6 @@
 * commas on long numbers
 * custom graphs for *cumulative harvest*
 * *mbft* for harvested
-* acres of spotted owl habitat
-* stacked bar chart
 
 # time maps
 * timemap slider layer disintegrates at low screen resolutions
