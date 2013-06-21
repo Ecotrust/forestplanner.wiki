@@ -58,8 +58,8 @@
 ## 
 ## Spatial constraints
 * add stream buffers
-* remove critical habitat, critical stream, protected, soil
-* rename "Critical Habitat to Public Lands Critical habitat"
+* ~~remove critical habitat, critical stream, protected, soil~~
+* ~~rename Critical Habitat to Public Lands Critical habitat~~
 
 ## Scenario creation
 * ~~less verbose~~
