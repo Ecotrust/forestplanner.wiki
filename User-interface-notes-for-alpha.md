@@ -1,6 +1,6 @@
 ## quick fixes
 * rm "Number of Stands"
-* are you sure you want to delete THIS stand
+* ~~ are you sure you want to delete THIS stand ~~
 
 ## Properties
 * ~~Rm manage your properties~~
@@ -8,20 +8,20 @@
 * zoom in to default selected property
 * new property: double-click to finish
 * property list repeats (unable to reproduce)
-* clicking property on map should select it
+* clicking property on map should select it - (note: this seems to work, sometimes)
 
 ## Info
 * info for each step in place 
 * tooltips for terminology
 
 ## Map styling
-* stand boundaries are too thin
-* property vs stand bnd
-* stands should be semi-transparent to differentiate from empty space 
+* ~~stand boundaries are too thin~~
+* property vs stand bnd (?? -wm)
+* ~~stands should be semi-transparent to differentiate from empty space~~ 
 * selected property should be styled
 
 ## map
-* map layer list => Properties -> MY properties, MY active propties
+* ~~map layer list => Properties -> MY properties, MY active properties~~
 * another legend tab
 * + becomes layers icon, other tab == legend icon
 
