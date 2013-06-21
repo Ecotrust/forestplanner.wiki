@@ -34,7 +34,7 @@
 * cancel does not revert back shape
 * next step button 
 * remove pagination
-* ~~ cancel when digitizing should say "done" -- Was this for the 'Confirm Stand Boundaries' view? If so, it will also need to save the last stand first. If not, which view? --wm Finished -mp ~~
+* ~~cancel when digitizing should say "done" -- Was this for the 'Confirm Stand Boundaries' view? If so, it will also need to save the last stand first. If not, which view? --wm Finished -mp ~~
 
 ## Splash screen
 * Eastside pics
