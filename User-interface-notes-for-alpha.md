@@ -37,9 +37,8 @@
 
 ## Splash screen
 * Eastside pics
-* rm text
-* add screenshots
-
+* ~~rm text~~
+* ~~add screenshots~~
 
 ## Strata
 * species default to blank
@@ -56,9 +55,7 @@
 * unselected stands automatically get the color of the newly created strata
 * after hitting 3 of 3 .. message to move on next step?
 
-## Nearest neighbor
-* Less strict - more warnings
-
+## 
 ## Spatial constraints
 * add stream buffers
 * remove critical habitat, critical stream, protected, soil
@@ -71,7 +68,7 @@
 * ~~next step and cancel scenario button should be together~~
 * ~~Spell out "Apply" like strata~~
 * ~~Modal for edit and add new Rx (not actually modal but close in theory~~
-* ~~ only show if there is remainder ~~
+* ~~only show if there is remainder~~
 * break down step 3 stand count by Rx
 * ~~define default rx as Grow only~~
 * if stands need vegetation type applied in the scenario step, highlight step 3
@@ -105,4 +102,5 @@
 * layer manager
 * clipping and stand validation
 * async communication
+* Nearest neighbor; Less strict - more warnings
 
