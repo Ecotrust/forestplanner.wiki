@@ -92,15 +92,6 @@
 
 # time maps
 * timemap slider layer disintegrates at low screen resolutions
-* selected scenario
-* normalize by area for time maps
-* click/hover for value
-* cut type
-* rxs
-
-# Future interface
-* layer manager
-* clipping and stand validation
-* async communication
-* Nearest neighbor; Less strict - more warnings
+* improve selected scenario dropdowns
+* normalize by area for time maps (happens at the model level)
 
