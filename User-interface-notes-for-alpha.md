@@ -1,46 +1,46 @@
-# Properties
+
+## quick fixes
+* rm "Number of Stands"
+* are you sure you want to delete THIS stand
+
+## Properties
 * ~~Rm manage your properties~~
 * no dropdown, strata-style list
 * zoom in to default selected property
-* rm "Number of Stands"
 * new property: double-click to finish
 * property list repeats
 * button for Next step; better way to get to step 
-* selected property should be styled
 * clicking property should select
 
+## Info
 * info for each step in place 
-* tooltips for 
+* tooltips for terminology
 
-
-* stand hard to differentiate from empty space
-* stand boundaries are thin
+## Map styling
+* stand boundaries are too thin
 * property vs stand bnd
-* stands are semmi-transparent 
+* stands should be semi-transparent to differentiate from empty space 
+* selected property should be styled
 
-# map
+## map
 * map layer list => Properties -> my properties, MY active propties
 * another legend tab
-* + becomes layers icon, legend icon
+* + becomes layers icon, other tab == legend icon
 
+## Stand
 * after Done editing, select stand on map
-
 * stand age in the nearest neighbor results
 * (low) remember stand
 * click wait drags
 * refresh stand list without full page
 * cancel does not revert back shape
-* are you sur eyou want to delete THIS stand
 * next step button 
 
 ## Splash screen
 * Eastside pics
 * rm text
-* screenshots
+* add screenshots
 
-
-## Maps
-* Map Legend is off screen with small monitors
 
 ## Strata
 * species default to blank
