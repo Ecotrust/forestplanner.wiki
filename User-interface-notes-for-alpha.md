@@ -66,16 +66,14 @@
 
 ## Scenario creation
 * ~~less verbose~~
-* create rx decision text too big.
-* remember answer, not question: question
-* rewrite decision trees to not say "yes" but "precomm thin"
-* clear separation b/t cancel scenario and cancel rx
-* next step and cancel scenario button should be together
-* Spell out "Apply" like strata
-* Modal for edit and add new Rx
-* There is no remainder! Warn. 
+* ~~create rx decision text too big.~~
+* ~~clear separation b/t cancel scenario and cancel rx~~
+* ~~next step and cancel scenario button should be together~~
+* ~~Spell out "Apply" like strata~~
+* ~~Modal for edit and add new Rx (not actually modal but close in theory~~
+* ~~There is no remainder! Warn. ~~
 * break down step 3 stand count by Rx
-* define default rx as Grow only
+* ~~define default rx as Grow only~~
 * if stands need vegetation type applied in the scenario step, highlight step 3
 * Please REVIEW and Edit
 
