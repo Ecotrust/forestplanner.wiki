@@ -22,14 +22,12 @@
 
 ## map
 * ~~map layer list => Properties -> MY properties, MY active properties~~
-* another legend tab
-* + becomes layers icon, other tab == legend icon
+* fix geosearch positioning 
 
 ## Stand
 * after Done editing, select stand on map
 * stand age in the nearest neighbor results
 * (low) remember stand
-* click wait drags
 * refresh stand list without full page
 * cancel does not revert back shape
 * next step button 
@@ -69,7 +67,7 @@
 * ~~Spell out "Apply" like strata~~
 * ~~Modal for edit and add new Rx (not actually modal but close in theory~~
 * ~~only show if there is remainder~~
-* break down step 3 summary/stand count by Rx
+*
 * ~~define default rx as Grow only~~
 * if stands need vegetation type applied in the scenario step, highlight step 3
 
@@ -82,13 +80,11 @@
 * ~~back to properties from scenario -> charts are still visible below map~~
 
 # graphs
-* units and text
 * commas on long numbers
 * custom graphs for *cumulative harvest*
-* *mbft* for harvested
+* *mbft* for harvested timber
 
 # time maps
 * timemap slider layer disintegrates at low screen resolutions
-* improve selected scenario dropdowns
 * normalize by area for time maps (happens at the model level)
 
