@@ -28,10 +28,9 @@
 * after Done editing, select stand on map
 * stand age in the nearest neighbor results
 * (low) remember stand
-* refresh stand list without full page
 * cancel does not revert back shape
 * next step button 
-* remove pagination
+* ~~remove pagination~~
 
 ## Splash screen
 * Eastside pics
