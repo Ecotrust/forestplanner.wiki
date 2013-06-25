@@ -7,8 +7,8 @@
 * ~~no dropdown, strata-style list~~
 * zoom in to default selected property
 * ~~new property: double-click to finish~~
-* property list repeats (unable to reproduce)
-* clicking property on map should select it - (note: this seems to work, sometimes)
+* property list repeats 
+* ~~clicking property on map should select it(works as expected)~~
 
 ## Info
 * info for each step in place 
