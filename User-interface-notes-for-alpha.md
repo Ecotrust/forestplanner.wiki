@@ -79,11 +79,11 @@
 * ~~back to properties from scenario -> charts are still visible below map~~
 
 # graphs
-* commas on long numbers
-* custom graphs for *cumulative harvest*
-* *mbft* for harvested timber
+* ~~commas on long numbers~~
+* ~~custom graphs for cumulative harvest~~
+* ~~mbft for harvested timber~~
 
 # time maps
 * timemap slider layer disintegrates at low screen resolutions
-* normalize by area for time maps (happens at the model level)
+* ~~normalize by area for time maps~~
 
