@@ -71,7 +71,7 @@
 * if stands need vegetation type applied in the scenario step, highlight step 3
 
 ## Navigation & general workflow
-* ~~Button sizes differ ~~
+* ~~Button sizes differ~~
 * ~~navigation methods are inconsistent b/t pages~~
 * ~~property name should always be visible~~
 * ~~back to properties from strata -> selects wrong property~~
