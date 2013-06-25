@@ -22,7 +22,7 @@
 
 ## map
 * ~~map layer list => Properties -> MY properties, MY active properties~~
-* fix geosearch positioning 
+* fix geosearch positioning, map height (changed due to navigation bar - we should set to avoid vertical scrollbar)
 
 ## Stand
 * after Done editing, select stand on map
