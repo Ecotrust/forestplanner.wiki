@@ -7,7 +7,7 @@
 * ~~no dropdown, strata-style list~~
 * zoom in to default selected property
 * ~~new property: double-click to finish~~
-* property list repeats 
+* ~~property list repeats (seems to work now that routing is all hooked up)~~ 
 * ~~clicking property on map should select it(works as expected)~~
 
 ## Map styling
