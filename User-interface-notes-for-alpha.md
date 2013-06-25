@@ -10,10 +10,6 @@
 * property list repeats 
 * ~~clicking property on map should select it(works as expected)~~
 
-## Info
-* info for each step in place 
-* tooltips for terminology
-
 ## Map styling
 * ~~stand boundaries are too thin~~
 * differentiate property outline from stand boundary
