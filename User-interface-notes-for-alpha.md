@@ -1,3 +1,35 @@
+# Top priority
+
+## Stand
+* after Done editing, select stand on map
+* stand age in the nearest neighbor results
+* cancel does not revert back shape
+* next step button 
+* ~~remove pagination~~
+
+## Strata
+* species default to blank
+* Have to re-select species in dropdown in order to get size classes
+* pie chart shows 100% even if you've entered < 100% (add unspecified)
+* more explicit messaging about going over 100%
+* pie chart percentages (round)
+* validate percentages
+* ~~delete strata does not unapply the stand color in the map~~
+* always have an "unspecified" entry in the table and charts (the remaining percentage)
+* color palette repeats on the pie charts
+* Once 100% is entered, disable additional entries (??)
+* Messaging if no nearest neighbor candidates!! check for 400s 
+* unselected stands automatically get the color of the newly created strata
+* after hitting 3 of 3 .. message to move on next step?
+
+# Other priorities
+
+## Splash screen
+* Eastside pics
+* ~~rm text~~
+* ~~add screenshots~~
+
+
 ## quick fixes
 * ~~rm "Number of Stands" (still there but hidden behind 'dev more' in case we need it)~~
 * ~~are you sure you want to delete THIS stand~~
@@ -20,32 +52,7 @@
 * ~~map layer list => Properties -> MY properties, MY active properties~~
 * ~~fix geosearch positioning, map height (changed due to navigation bar - we should set to avoid vertical scrollbar)~~
 
-## Stand
-* after Done editing, select stand on map
-* stand age in the nearest neighbor results
-* cancel does not revert back shape
-* next step button 
-* ~~remove pagination~~
 
-## Splash screen
-* Eastside pics
-* ~~rm text~~
-* ~~add screenshots~~
-
-## Strata
-* species default to blank
-* Have to re-select species in dropdown in order to get size classes
-* pie chart shows 100% even if you've entered < 100% (add unspecified)
-* more explicit messaging about going over 100%
-* pie chart percentages (round)
-* validate percentages
-* ~~delete strata does not unapply the stand color in the map~~
-* always have an "unspecified" entry in the table and charts (the remaining percentage)
-* color palette repeats on the pie charts
-* Once 100% is entered, disable additional entries (??)
-* Messaging if no nearest neighbor candidates!! check for 400s 
-* unselected stands automatically get the color of the newly created strata
-* after hitting 3 of 3 .. message to move on next step?
 
 ## 
 ## Spatial constraints
@@ -81,4 +88,3 @@
 # time maps
 * ~~timemap slider layer disintegrates at low screen resolutions~~
 * ~~normalize by area for time maps~~
-
