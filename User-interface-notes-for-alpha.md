@@ -1,13 +1,13 @@
-# Top priority
+## Top priority
 
-## Stand
+### Stand
 * after Done editing, select stand on map
 * stand age in the nearest neighbor results
 * cancel does not revert back shape
 * next step button 
 * ~~remove pagination~~
 
-## Strata
+### Strata
 * species default to blank
 * Have to re-select species in dropdown in order to get size classes
 * pie chart shows 100% even if you've entered < 100% (add unspecified)
