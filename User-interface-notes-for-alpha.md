@@ -23,7 +23,6 @@
 ## Stand
 * after Done editing, select stand on map
 * stand age in the nearest neighbor results
-* (low) remember stand
 * cancel does not revert back shape
 * next step button 
 * ~~remove pagination~~
