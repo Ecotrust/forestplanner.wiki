@@ -80,6 +80,6 @@
 * ~~mbft for harvested timber~~
 
 # time maps
-* timemap slider layer disintegrates at low screen resolutions
+* ~~timemap slider layer disintegrates at low screen resolutions~~
 * ~~normalize by area for time maps~~
 
