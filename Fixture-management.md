@@ -37,8 +37,6 @@ INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
 
 * Create indicies; see [Indexing Postgres Tables](Indexing Postgres Tables)
 * after data is imported, datamigration is likely necessary:
-
-whenever fake_scenariostands changes:
 ```
 python manage.py clear_cache
 python manage.oy shell
