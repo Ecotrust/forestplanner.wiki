@@ -15,7 +15,54 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
 
 ##### SpatialConstraint (not currently required in Alpha)
 
-##### FVSAggregate and ConditionVariantLookup
+##### FVSAggregate and ConditionVariantLookup (THE MULTI-CSV WAY for production machines)
+* Run fvsbatch
+
+* Copy over csvs to production machine (all in a single directory so xfs filesystem is recomended)
+
+* create files.txt
+```
+ls -1 /mnt/ebsFINAL/ > files.txt
+```
+
+* COPY csvs into postgres. See [copy.sh](https://github.com/Ecotrust/growth-yield-batch/blob/master/scripts/copy.sh)
+
+* Populate conditionvariantlookup table based on fvsaggregate table
+```
+INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
+  SELECT cond as cond_id, var as variant_code
+  FROM trees_fvsaggregate
+  GROUP BY cond, var
+```
+
+* Create indicies; see [Indexing Postgres Tables](Indexing Postgres Tables)
+* after data is imported, datamigration is likely necessary:
+
+whenever fake_scenariostands changes:
+```
+python manage.py clear_cache
+python manage.oy shell
+
+from trees.models import Scenario, Stand, ScenarioNotRunnable
+from trees.utils import fake_scenariostands
+
+# Rerun impute_nearest_neighbor task on all existing stands
+for stand in Stand.objects.all():
+    stand.cond_id = None
+    stand.save()
+
+# WAIT FOR IT
+for scenario in Scenario.objects.all():
+    print "-" * 80
+    print scenario, scenario.name
+    try:
+        fake_scenariostands(scenario)
+        scenario.run()
+    except ScenarioNotRunnable:
+        pass
+```
+
+##### FVSAggregate and ConditionVariantLookup (THE SINGLE-CSV WAY for dev machines)
 * Run fvsbatch
 
 IF schema / parsing has changed
