@@ -9,7 +9,7 @@ CREATE INDEX idx_trees_conditionvariantlookup_variant_code ON trees_conditionvar
 CREATE INDEX idx_treelive_summary_test ON treelive_summary (fia_forest_type_name, pct_of_totalba, calc_dbh_class);
 ```
 
-But these don't possibily due to the NOT IN clause on fia_forest_type_name?
+But these don't possibly due to the NOT IN clause on fia_forest_type_name?
 ```
 CREATE INDEX idx_treelive_summary_test ON treelive_summary (fia_forest_type_name, pct_of_totalba, calc_dbh_class);
 CREATE INDEX idx_treelive_summary_fia_forest_type_name ON treelive_summary (fia_forest_type_name);
@@ -33,13 +33,9 @@ CREATE INDEX idx_treelive_summary_pct_of_totalba ON treelive_summary (pct_of_tot
 VACUUM ANALYZE;
 ```
 
-This really doesnt seem to improve anything on the medium-sized table, so lets just drop the indexes. Revisit this when we load the full dataset.
+When loading the data, it can help to remove them 
 ```
-DROP INDEX idx_trees_scenariostand_cond_id;
-DROP INDEX idx_trees_scenariostand_rx_internal_num;
-DROP INDEX idx_trees_scenariostand_offset;
 DROP INDEX idx_trees_fvsaggregate_cond;
 DROP INDEX idx_trees_fvsaggregate_rx ;
 DROP INDEX idx_trees_fvsaggregate_offset;
-
 ```
