@@ -26,6 +26,7 @@ CREATE INDEX idx_treelive_summary_pct_of_totalba ON treelive_summary (pct_of_tot
         CREATE INDEX idx_trees_fvsaggregate_offset ON trees_fvsaggregate ("offset");
 
         CREATE INDEX idx_trees_scenariostand_cond_id ON trees_scenariostand (cond_id);
+        CREATE INDEX idx_trees_scenariostand_cond_id ON trees_scenariostand (scenario_id);
         CREATE INDEX idx_trees_scenariostand_rx_internal_num ON trees_scenariostand (rx_internal_num);
         CREATE INDEX idx_trees_scenariostand_offset ON trees_scenariostand ("offset");
 
