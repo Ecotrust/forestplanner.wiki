@@ -8,18 +8,18 @@
 * ~~remove pagination~~
 
 ### Strata
-* species default to blank
+* ~~species default to blank~~
 * Have to re-select species in dropdown in order to get size classes
-* pie chart shows 100% even if you've entered < 100% (add unspecified)
-* more explicit messaging about going over 100%
-* pie chart percentages (round)
-* validate percentages
+* ~~pie chart shows 100% even if you've entered < 100% (add unspecified)~~
+* ~~more explicit messaging about going over 100%~~
+* ~~pie chart percentages (round)~~
+* ~~validate percentages~~
 * ~~delete strata does not unapply the stand color in the map~~
-* always have an "unspecified" entry in the table and charts (the remaining percentage)
-* color palette repeats on the pie charts
-* Once 100% is entered, disable additional entries (??)
+* ~~always have an "unspecified" entry in the table and charts (the remaining percentage)~~
+* color palette repeats on the pie charts (can't reproduce -wm)
+* ~~Once 100% is entered, disable additional entries~~
 * Messaging if no nearest neighbor candidates!! check for 400s 
-* unselected stands automatically get the color of the newly created strata
+* unselected stands automatically get the color of the newly created strata (only after 400 error)
 * after hitting 3 of 3 .. message to move on next step?
 
 # Other priorities
