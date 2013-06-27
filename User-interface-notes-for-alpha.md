@@ -1,7 +1,7 @@
 ## Top priority
 
 ### Stand
-* after Done editing, select stand on map
+* ~~after Done editing, select stand on map~~
 * ~~stand age in the nearest neighbor results~~
 * cancel does not revert back shape
 * next step button 
