@@ -27,6 +27,8 @@ ls -1 /mnt/ebsFINAL/ > files.txt
 
 * COPY csvs into postgres. See [copy.sh](https://github.com/Ecotrust/growth-yield-batch/blob/master/scripts/copy.sh)
 
+* `ANALYZE trees_fvsaggregate`
+  
 * Populate conditionvariantlookup table based on fvsaggregate table
 ```
 INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
