@@ -5,11 +5,12 @@
 * ~~stand age in the nearest neighbor results~~
 * cancel does not revert back shape
 * next step button 
+* not unloading stands when going from stands to properties
 * ~~remove pagination~~
 
 ### Strata
 * ~~species default to blank~~
-* Have to re-select species in dropdown in order to get size classes
+* ~~Have to re-select species in dropdown in order to get size classes~~
 * ~~pie chart shows 100% even if you've entered < 100% (add unspecified)~~
 * ~~more explicit messaging about going over 100%~~
 * ~~pie chart percentages (round)~~
@@ -25,7 +26,7 @@
 # Other priorities
 
 ## Splash screen
-* Eastside pics
+* Eastside pics - remove weird road photo, + mgmt, + dry side
 * ~~rm text~~
 * ~~add screenshots~~
 
@@ -41,12 +42,14 @@
 * ~~new property: double-click to finish~~
 * ~~property list repeats (seems to work now that routing is all hooked up)~~ 
 * ~~clicking property on map should select it(works as expected)~~
+* Add 'show all properties' back to main properties view 
+
 
 ## Map styling
 * ~~stand boundaries are too thin~~
 * differentiate property outline from stand boundary
 * ~~stands should be semi-transparent to differentiate from empty space~~ 
-* selected property should be styled
+* selected property should be styled - extra name styling? 
 
 ## map
 * ~~map layer list => Properties -> MY properties, MY active properties~~
