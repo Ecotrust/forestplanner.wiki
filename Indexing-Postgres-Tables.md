@@ -21,10 +21,6 @@ CREATE INDEX idx_treelive_summary_pct_of_totalba ON treelive_summary (pct_of_tot
 ``` 
         CREATE INDEX idx_trees_fvsaggregate_var ON trees_fvsaggregate (var);
         CREATE INDEX idx_trees_fvsaggregate_year ON trees_fvsaggregate (year);
-```
-
-#### For the join queries
-```
         CREATE INDEX idx_trees_fvsaggregate_cond ON trees_fvsaggregate (cond);
         CREATE INDEX idx_trees_fvsaggregate_rx ON trees_fvsaggregate (rx);
         CREATE INDEX idx_trees_fvsaggregate_offset ON trees_fvsaggregate ("offset");
