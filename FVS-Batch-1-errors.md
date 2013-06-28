@@ -1,9 +1,9 @@
 
-
+```
 ubuntu@ip-10-253-76-148:~/copy$ grep COPY results.txt | wc -l
 732660 # correct
 ubuntu@ip-10-253-76-148:~/copy$ grep "COPY 126" results.txt | wc -l
-732651 # Nine plots that had different number of rows!
+732651 # Nine plots that had different number of rows than 126!
 ubuntu@ip-10-253-76-148:~/copy$ grep "COPY" results.txt | grep -v 126
 COPY 133 # varBM_rx21_cond6820_site4.csv
 COPY 133 # varCA_rx2_cond2406_site4.csv
@@ -15,3 +15,4 @@ COPY 145 # varPN_rx3_cond14247_site2.csv
 COPY 142 # varPN_rx4_cond34026_site2.csv
 COPY 160 # varWC_rx24_cond28479_site2.csv
 # not sure about these yet.....
+```
