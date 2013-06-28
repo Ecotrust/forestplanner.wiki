@@ -1,4 +1,3 @@
-
 ```
 ubuntu@ip-10-253-76-148:~/copy$ grep COPY results.txt | wc -l
 732660 # correct
@@ -16,3 +15,5 @@ COPY 142 # varPN_rx4_cond34026_site2.csv
 COPY 160 # varWC_rx24_cond28479_site2.csv
 # not sure about these yet.....
 ```
+
+David to provide list of conditions with more serious errors indicated in errors.txt files.
