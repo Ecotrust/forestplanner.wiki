@@ -17,16 +17,16 @@
 * ~~validate percentages~~
 * ~~delete strata does not unapply the stand color in the map~~
 * ~~always have an "unspecified" entry in the table and charts (the remaining percentage)~~
-* color palette repeats on the pie charts (can't reproduce -wm)
+* ~~color palette repeats on the pie charts (can't reproduce -wm)~~
 * ~~Once 100% is entered, disable additional entries~~
-* Messaging if no nearest neighbor candidates!! check for 400s 
-* unselected stands automatically get the color of the newly created strata (only after 400 error)
-* after hitting 3 of 3 .. message to move on next step?
+* ~~Messaging if no nearest neighbor candidates!! check for 400s ~~
+* ~~unselected stands automatically get the color of the newly created strata (only after 400 error)~~
+* ~~after hitting 3 of 3 .. message to move on next step?~~
 
 # Other priorities
 
 ## Splash screen
-* Eastside pics - remove weird road photo, + mgmt, + dry side
+* ~~Eastside pics - remove weird road photo ~~
 * ~~rm text~~
 * ~~add screenshots~~
 
