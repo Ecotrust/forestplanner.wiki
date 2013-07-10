@@ -26,7 +26,7 @@
 # Other priorities
 
 ## Splash screen
-* ~~Eastside pics - remove weird road photo ~~
+* ~~Eastside pics. remove weird road photo~~
 * ~~rm text~~
 * ~~add screenshots~~
 
@@ -73,7 +73,7 @@
 * ~~only show if there is remainder~~
 *
 * ~~define default rx as Grow only~~
-* if stands need vegetation type applied in the scenario step, highlight step 3
+* ~~if stands need vegetation type applied in the scenario step, highlight step 3~~ Added a link to vegetation types from within the warning for now.
 
 ## Navigation & general workflow
 * ~~Button sizes differ~~
