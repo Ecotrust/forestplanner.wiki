@@ -10,6 +10,7 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
 ### Models with fixtures installed with initial_data.json [1]:
   * FVSVariant
   * Rx
+  * TimberPrice
 
 ### Models with fixtures installed manually:
 
@@ -67,4 +68,4 @@ For dev machines where you want a smaller chunk of test data, please see [FVSAgg
 ## Notes
 
 [1] To create trees initial_data fixture:
-    ```python manage.py dumpdata --indent=2 trees.fvsvariant trees.rx > trees/fixtures/initial_data.json```
+    ```python manage.py dumpdata --indent=2 trees.fvsvariant trees.rx trees.timberprice > trees/fixtures/initial_data.json```
