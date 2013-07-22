@@ -35,6 +35,8 @@ VACUUM ANALYZE;
 
 When loading the data, it can help to remove them 
 ```
+DROP INDEX idx_trees_fvsaggregate_var;
+DROP INDEX idx_trees_fvsaggregate_year;
 DROP INDEX idx_trees_fvsaggregate_cond;
 DROP INDEX idx_trees_fvsaggregate_rx ;
 DROP INDEX idx_trees_fvsaggregate_offset;
