@@ -12,6 +12,9 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * Rx
   * TimberPrice
 
+To create trees initial_data fixture:
+    ```python manage.py dumpdata --indent=2 trees.fvsvariant trees.rx trees.timberprice > trees/fixtures/initial_data.json```
+
 ### Models with fixtures installed manually:
 
 ##### SpatialConstraint (not currently required in Alpha)
@@ -44,7 +47,7 @@ REINDEX TABLE trees_fvsaggregate;
 REINDEX TABLE trees_conditionvariantlookup;
 ```
 
-* after data is imported, datamigration is likely necessary:
+* after data is imported, datamigration *may* be necessary. If the new fvsaggregate data can and should impact a stand's nearest neighbor match, it might be necessary to rerun the nearest neighbor process on those stands:
 ```
 python manage.py clear_cache
 python manage.oy shell
@@ -53,11 +56,12 @@ from trees.models import Scenario, Stand, ScenarioNotRunnable
 from trees.utils import fake_scenariostands
 
 # Rerun impute_nearest_neighbor task on all existing stands
-for stand in Stand.objects.all():
+for stand in Stand.objects.filter(...):
     stand.cond_id = None
     stand.save()
 
-# WAIT FOR IT
+# Wait for all stand.cond_id to be reimputed. 
+# Rerun scenarios IF necessary
 for scenario in Scenario.objects.all():
     print "-" * 80
     print scenario, scenario.name
@@ -69,8 +73,3 @@ for scenario in Scenario.objects.all():
 ```
 
 For dev machines where you want a smaller chunk of test data, please see [FVSAggregate and ConditionVariantLookup THE SINGLE CSV WAY](FVSAggregate and ConditionVariantLookup THE SINGLE CSV WAY) and use the `import_data` management command.
-
-## Notes
-
-[1] To create trees initial_data fixture:
-    ```python manage.py dumpdata --indent=2 trees.fvsvariant trees.rx trees.timberprice > trees/fixtures/initial_data.json```
