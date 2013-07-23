@@ -38,7 +38,12 @@ INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
   GROUP BY cond, var
 ```
 
-* Create indicies; see [Indexing Postgres Tables](Indexing Postgres Tables)
+* Create indicies; see [Indexing Postgres Tables](Indexing Postgres Tables) . If indexes already exist, you should probably reindex them by 
+```
+REINDEX TABLE trees_fvsaggregate;
+REINDEX TABLE trees_conditionvariantlookup;
+```
+
 * after data is imported, datamigration is likely necessary:
 ```
 python manage.py clear_cache
