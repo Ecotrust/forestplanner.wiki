@@ -7,7 +7,7 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * FVSSpecies
   * TreeliveSummary
  
-### Models with fixtures installed with initial_data.json [1]:
+### Models with fixtures installed with initial_data.json (happens automatically on migrate):
   * FVSVariant
   * Rx
   * TimberPrice
