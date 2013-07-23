@@ -31,7 +31,7 @@ ls -1 /mnt/ebsFINAL/ > files.txt
 
 * COPY csvs into postgres. See [copy.sh](https://github.com/Ecotrust/growth-yield-batch/blob/master/scripts/copy.sh)
 
-* `VACUUM ANALYZE trees_fvsaggregate`
+* `VACUUM ANALYZE trees_fvsaggregate` ... if a huge chunk of the table has been deleted/updated, might look into running `VACUUM FULL`.
   
 * Populate conditionvariantlookup table based on fvsaggregate table
 ```
@@ -45,6 +45,7 @@ INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
 ```
 REINDEX TABLE trees_fvsaggregate;
 REINDEX TABLE trees_conditionvariantlookup;
+VACUUM ANALYZE;
 ```
 
 * after data is imported, datamigration *may* be necessary. If the new fvsaggregate data can and should impact a stand's nearest neighbor match, it might be necessary to rerun the nearest neighbor process on those stands:
