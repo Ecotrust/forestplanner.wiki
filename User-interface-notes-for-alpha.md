@@ -19,9 +19,10 @@
 * ~~always have an "unspecified" entry in the table and charts (the remaining percentage)~~
 * ~~color palette repeats on the pie charts (can't reproduce -wm)~~
 * ~~Once 100% is entered, disable additional entries~~
-* ~~Messaging if no nearest neighbor candidates!! check for 400s ~~
+* ~~Messaging if no nearest neighbor candidates!! check for 400s~~
 * ~~unselected stands automatically get the color of the newly created strata (only after 400 error)~~
 * ~~after hitting 3 of 3 .. message to move on next step?~~
+* editing vegetation type leaves empty species type descriptor in box: '?" to ?" Unknown type (100%)' [clear on refresh]
 
 # Other priorities
 
