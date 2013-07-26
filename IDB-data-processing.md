@@ -1,3 +1,4 @@
+### In the Access DB
 The final IdbSummary table (one row per condition)
 ```
 MAKE_Qry_MP_BASE > Tbl_MP_Base >
@@ -8,6 +9,28 @@ The final TreeliveSummary table (multiple rows for each species-size class in ea
 MAKE_TREELIVE_SUMMARY_STEP1 > Tbl_MP_TREELIVE_SUMMARY_SPECIESSIZECLS
 MAKE_TREELIVE_SUMMARY_STEP2 > Tbl_MP_FINAL_TREELIVE_SUMMARY
 ```
+
+### In postgres, fix stand_age code
+
+```
+    UPDATE idb_summary
+    SET stand_age = Null 
+    WHERE stand_age >= 99;
+
+    UPDATE idb_summary
+    SET stand_age = (stand_age * 10) - 5
+    WHERE stand_age <= 20;
+
+    UPDATE idb_summary
+    SET stand_age = 250
+    WHERE stand_age = 21;
+
+    UPDATE idb_summary
+    SET stand_age = 350
+    WHERE stand_age = 22;
+```
+
+And create fixture (see fixture management page)
 
 ## Potential check_integrity errors
 ```
