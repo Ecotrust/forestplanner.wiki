@@ -10,7 +10,7 @@ MAKE_TREELIVE_SUMMARY_STEP1 > Tbl_MP_TREELIVE_SUMMARY_SPECIESSIZECLS
 MAKE_TREELIVE_SUMMARY_STEP2 > Tbl_MP_FINAL_TREELIVE_SUMMARY
 ```
 
-### In postgres, fix stand_age code
+### Once in postgres, fix stand_age code
 
 ```
     UPDATE idb_summary
@@ -30,7 +30,13 @@ MAKE_TREELIVE_SUMMARY_STEP2 > Tbl_MP_FINAL_TREELIVE_SUMMARY
     WHERE stand_age = 22;
 ```
 
-And create fixture (see fixture management page)
+## create fixtures as tab separated files
+
+export from access and/or 
+```
+COPY idb_summary TO '/home/vagrant/test/idb_summary.tsv' WITH NULL AS '';
+```
+
 
 ## Potential check_integrity errors
 ```
