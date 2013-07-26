@@ -73,4 +73,4 @@ for scenario in Scenario.objects.all():
         pass
 ```
 
-For dev machines where you want a smaller chunk of test data, please see [FVSAggregate and ConditionVariantLookup THE SINGLE CSV WAY](FVSAggregate and ConditionVariantLookup THE SINGLE CSV WAY) and use the `import_data` management command.
+For dev machines where you want a smaller chunk of test data, use the `import_data` management command then follow the appropriate migration procedures.
