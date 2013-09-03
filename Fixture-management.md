@@ -12,7 +12,7 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * Rx
   * TimberPrice
 
-To create trees initial_data fixture:
+If the data get updated, re-create the initial_data fixture and commit it:
     ```python manage.py dumpdata --indent=2 trees.fvsvariant trees.rx trees.timberprice > trees/fixtures/initial_data.json```
 
 ### Models with fixtures installed manually:
@@ -24,9 +24,9 @@ To create trees initial_data fixture:
 
 * Copy over csvs to production machine (all in a single directory so xfs filesystem is recomended)
 
-* create files.txt
+* create files.txt, a list of all growth-yield-batch csvs to load.
 ```
-ls -1 /mnt/ebsFINAL/ > files.txt
+ls -1 /mnt/ebsFINAL/*.csv > files.txt
 ```
 
 * COPY csvs into postgres. See [copy.sh](https://github.com/Ecotrust/growth-yield-batch/blob/master/scripts/copy.sh)
