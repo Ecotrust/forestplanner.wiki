@@ -43,6 +43,8 @@ INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
 
 * Create indicies; see [Indexing Postgres Tables](Indexing Postgres Tables) . If indexes already exist, you should probably reindex them by 
 ```
+-- Don't blindly run these! Use your judgement as to whether these are necessary
+CLUSTER trees_fvsaggregate USING idx_trees_fvsaggregate_cond;
 REINDEX TABLE trees_fvsaggregate;
 REINDEX TABLE trees_conditionvariantlookup;
 VACUUM ANALYZE;
