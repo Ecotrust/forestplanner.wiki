@@ -10,6 +10,8 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * ConditionVariantLookup [1]
 
 1. [Procedures for updating these from new GYBatch runs](https://github.com/Ecotrust/land_owner_tools/wiki/Fixture-management#fvsaggregate-and-conditionvariantlookup-the-multi-csv-way-for-production-machines)
+
+2. All of these data are downloaded from `http://labs.ecotrust.org/forestplanner/data/*` if they are not already on your local drive. The `labs` url should be considered the authoritative source for this info. 
  
 ### Models with fixtures installed with initial_data.json (happens automatically on migrate):
   * FVSVariant
