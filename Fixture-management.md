@@ -6,6 +6,7 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * County
   * FVSSpecies
   * TreeliveSummary
+  * FVSAggregate and ConditionVariantLookup (**Note: Procedures for updating these from new GYBatch runs is below**)
  
 ### Models with fixtures installed with initial_data.json (happens automatically on migrate):
   * FVSVariant
@@ -15,7 +16,7 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
 If the data get updated, re-create the initial_data fixture and commit it:
     ```python manage.py dumpdata --indent=2 trees.fvsvariant trees.rx trees.timberprice > trees/fixtures/initial_data.json```
 
-### Models with fixtures installed manually:
+### Models with fixtures that you MAY want to install manually:
 
 ##### SpatialConstraint (not currently required in Alpha)
 
