@@ -6,7 +6,10 @@ This app relies on a lot of pre-loaded data, much of it required for basic opera
   * County
   * FVSSpecies
   * TreeliveSummary
-  * FVSAggregate and ConditionVariantLookup (**Note: Procedures for updating these from new GYBatch runs is below**)
+  * FVSAggregate [1]
+  * ConditionVariantLookup [1]
+
+[1] (Procedures for updating these from new GYBatch runs)[https://github.com/Ecotrust/land_owner_tools/wiki/Fixture-management#fvsaggregate-and-conditionvariantlookup-the-multi-csv-way-for-production-machines]
  
 ### Models with fixtures installed with initial_data.json (happens automatically on migrate):
   * FVSVariant
