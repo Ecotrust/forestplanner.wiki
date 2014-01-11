@@ -7,6 +7,9 @@ Install vagrant, virtualbox and pip. On Linux:
 
 Get the land_owner_tools repo, and fire up the virtual dev environment
 ```
+ git clone https://github.com/Ecotrust/madrona.git
+ git clone https://github.com/Ecotrust/cost_model.git
+ git clone https://github.com/Ecotrust/harvest-scheduler.git
  git clone https://github.com/Ecotrust/land_owner_tools.git
  cd land_owner_tools/
  vagrant up
