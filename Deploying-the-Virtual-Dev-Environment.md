@@ -33,6 +33,12 @@ sudo service supervisor start
 
 Finally, you must modify `server_name` to `localhost` in `/etc/nginx/sites-enabled/forestplanner`. After that `fab dev restart services`.
 
+Install cost model
+```
+cd /usr/local/apps/cost_model
+python setup.py develop
+```
+
 You should be able to access the following urls:
 
 * http://localhost:8080 (app served by uwsgi/nginx)
