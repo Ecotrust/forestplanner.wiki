@@ -23,6 +23,16 @@ Only two things are missing now:
 * the raster data (2+GB). Though the app might function marginally without it, it is basically required for any real testing or use; install with `fab dev import_data` and wait...
 * the social auth keys. Not really required for local dev unless you want to test facebook/google logins; Get the fixture at `gis/projects/projects2011/LandOwnerTools/data/Fixtures` and `python manage.py loaddata secret_socialapps.json`
 
+
+If you're having problems with supervisord:
+```
+vagrant ssh
+sudo rm /var/run/supervisor.sock 
+sudo service supervisor start
+```
+
+Finally, you must modify `server_name` to `localhost` in `/etc/nginx/sites-enabled/forestplanner`. After that `fab dev restart services`.
+
 You should be able to access the following urls:
 
 * http://localhost:8080 (app served by uwsgi/nginx)
