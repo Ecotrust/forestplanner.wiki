@@ -38,6 +38,7 @@ Install cost model
 cd /usr/local/apps/cost_model
 sudo python setup.py develop 
 # install globally??? hard to install in venv ... error:None ... TODO
+# possible fix? https://github.com/pietern/hiredis-py/issues/2
 ```
 
 You should be able to access the following urls:
