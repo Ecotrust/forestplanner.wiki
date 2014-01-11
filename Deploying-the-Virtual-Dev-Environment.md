@@ -36,7 +36,8 @@ Finally, you must modify `server_name` to `localhost` in `/etc/nginx/sites-enabl
 Install cost model
 ```
 cd /usr/local/apps/cost_model
-python setup.py develop
+sudo python setup.py develop 
+# install globally??? hard to install in venv ... error:None ... TODO
 ```
 
 You should be able to access the following urls:
