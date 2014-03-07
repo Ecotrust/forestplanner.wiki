@@ -64,16 +64,21 @@ python manage.py shell
 from trees.models import Scenario, Stand, ScenarioNotRunnable
 from trees.utils import fake_scenariostands
 
+# how many don't currently have cond_ids
+Stand.objects.filter(cond_id=None).count()
+
 # Rerun impute_nearest_neighbor task on all existing stands
-for stand in Stand.objects.filter(...):
+for stand in Stand.objects.all():   #  or filter(...):
     stand.cond_id = None
     stand.save()
 
 # Wait for all stand.cond_id to be reimputed. 
+Stand.objects.filter(cond_id=None).count()  # should match before count
+
 # Rerun scenarios IF necessary
 for scenario in Scenario.objects.all():
     print "-" * 80
-    print scenario, scenario.name
+    print scenario, scenario.user, scenario.name
     try:
         fake_scenariostands(scenario)
         scenario.run()
