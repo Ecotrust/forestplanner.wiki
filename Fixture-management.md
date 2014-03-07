@@ -59,7 +59,7 @@ VACUUM ANALYZE;
 * after data is imported, datamigration *may* be necessary. If the new fvsaggregate data can and should impact a stand's nearest neighbor match, it might be necessary to rerun the nearest neighbor process on those stands:
 ```
 python manage.py clear_cache
-python manage.oy shell
+python manage.py shell
 
 from trees.models import Scenario, Stand, ScenarioNotRunnable
 from trees.utils import fake_scenariostands
