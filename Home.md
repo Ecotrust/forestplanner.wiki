@@ -1,10 +1,5 @@
 _Loosely-organized documentation on the structure of the code, decisions that were made, etc._
 
-### Planning
-
-* [[ User interface notes for Alpha ]]
-* [[ Future user stories ]]
-
 ### Data
 
 * [[Fixture Management]]
@@ -30,4 +25,7 @@ _Loosely-organized documentation on the structure of the code, decisions that we
 
 ### Old but maybe useful
 
+
+* [[ User interface notes for Alpha ]]
+* [[ Future user stories ]]
 * [[ GNN Attributes of Interest ]] (not using GNN as heavily anymore)
