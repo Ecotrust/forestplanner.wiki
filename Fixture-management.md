@@ -23,67 +23,113 @@ If the data get updated, re-create the initial_data fixture and commit it:
 
 ### Models with fixtures that you MAY want to install manually:
 
-##### SpatialConstraint (not currently required in Alpha)
+##### FVSAggregate and ConditionVariantLookup
 
-##### FVSAggregate and ConditionVariantLookup (THE MULTI-CSV WAY for production machines)
-* Run fvsbatch
+* prep the data per the `growth-yield-batch` docs
+* `build_keys`
+* `batch_fvs`
+* fix errors; if not fixable, remove the entire cond 
+    DELETE from trees_fvsaggregate where var = 'EC' and cond in (34101,34179,11385,34175,34194,11385);
+* QC row count
+    sqlite> select sum(cnt) 
+            from (select var, count(distinct(cond)), count(distinct(rx)),  count(distinct(cond)) * count(distinct(rx)) as cnt 
+                  from trees_fvsaggregate group by var) as foo;
+    8179
+    sqlite> select 8179 * 21;  -- 21 time periods
+    171759
+    sqlite> select count(*) from trees_fvsaggregate;
+    171759
+* determine FP schema (on dbshell, fp dev machine)
+    select column_name from information_schema.columns where table_name='trees_fvsaggregate' order by ordinal_position;
+        
+        "id", "agl", "bgl", "calc_carbon", "cond", "dead", "offset", "rx", "site", "total_stand_carbon", "var", "year", "merch_carbon_removed", "merch_carbon_stored", "cedr_bf", "cedr_hrv", "ch_cf", "ch_hw", "ch_tpa", "cut_type", "df_bf", "df_hrv", "es_btl", "firehzd", "hw_bf", "hw_hrv", "lg_cf", "lg_hw", "lg_tpa", "lp_btl", "mnconbf", "mnconhrv", "mnhw_bf", "mnhw_hrv", "nsodis", "nsofrg", "nsonest", "pine_bf", "pine_hrv", "pp_btl", "sm_cf", "sm_hw", "sm_tpa", "spprich", "sppsimp", "sprc_bf", "sprc_hrv", "wj_bf", "wj_hrv", "ww_bf", "ww_hrv", "after_ba", "after_merch_bdft", "after_merch_ft3", "after_total_ft3", "after_tpa", "age", "removed_merch_bdft", "removed_merch_ft3", "removed_total_ft3", "removed_tpa", "start_ba", "start_merch_bdft", "start_merch_ft3", "start_total_ft3", "start_tpa"
 
-* Copy over csvs to production machine (all in a single directory so xfs filesystem is recomended)
+* query data.db to match this schema, remove "id", ******** note "site" cast to int
 
-* create files.txt, a list of all growth-yield-batch csvs to load.
-```
-ls -1 /mnt/ebsFINAL/*.csv > files.txt
-```
+   << RUN THE QUERY SEEN BELOW >>
 
-* COPY csvs into postgres. See [copy.sh](https://github.com/Ecotrust/growth-yield-batch/blob/master/scripts/copy.sh)
+* output to csv
 
-* `VACUUM ANALYZE trees_fvsaggregate` ... if a huge chunk of the table has been deleted/updated, might look into running `VACUUM FULL`.
-  
-* Populate conditionvariantlookup table based on fvsaggregate table
-```
-INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
-  SELECT cond as cond_id, var as variant_code
-  FROM trees_fvsaggregate
-  GROUP BY cond, var
-```
+.mode tabs
+.headers off
+.output ../fvsaggregate_batch3.tsv
 
-* Create indicies; see [Indexing Postgres Tables](Indexing Postgres Tables) . If indexes already exist, you should probably reindex them by 
-```
--- Don't blindly run these! Use your judgement as to whether these are necessary
-CLUSTER trees_fvsaggregate USING idx_trees_fvsaggregate_cond;
-REINDEX TABLE trees_fvsaggregate;
-REINDEX TABLE trees_conditionvariantlookup;
-VACUUM ANALYZE;
-```
+    SELECT "agl", "bgl", "calc_carbon", "cond", "dead", "offset", "rx", cast("site" as integer) as "site", "total_stand_carbon", "var", "year", "merch_carbon_removed", "merch_carbon_stored", "cedr_bf", "cedr_hrv", "ch_cf", "ch_hw", "ch_tpa", "cut_type", "df_bf", "df_hrv", "es_btl", "firehzd", "hw_bf", "hw_hrv", "lg_cf", "lg_hw", "lg_tpa", "lp_btl", "mnconbf", "mnconhrv", "mnhw_bf", "mnhw_hrv", "nsodis", "nsofrg", "nsonest", "pine_bf", "pine_hrv", "pp_btl", "sm_cf", "sm_hw", "sm_tpa", "spprich", "sppsimp", "sprc_bf", "sprc_hrv", "wj_bf", "wj_hrv", "ww_bf", "ww_hrv", "after_ba", "after_merch_bdft", "after_merch_ft3", "after_total_ft3", "after_tpa", "age", "removed_merch_bdft", "removed_merch_ft3", "removed_total_ft3", "removed_tpa", "start_ba", "start_merch_bdft", "start_merch_ft3", "start_total_ft3", "start_tpa" FROM trees_fvsaggregate;
 
-* after data is imported, datamigration *may* be necessary. If the new fvsaggregate data can and should impact a stand's nearest neighbor match, it might be necessary to rerun the nearest neighbor process on those stands:
-```
-python manage.py clear_cache
-python manage.py shell
+* transfer tsv to dev server
+* load new data, dbshell on dev server
 
-from trees.models import Scenario, Stand, ScenarioNotRunnable
-from trees.utils import fake_scenariostands
+    DELETE from trees_fvsaggregate;  -- takes several minutes
 
-# how many don't currently have cond_ids
-Stand.objects.filter(cond_id=None).count()
+    COPY trees_fvsaggregate ("agl", "bgl", "calc_carbon", "cond", "dead", "offset", "rx", "site", "total_stand_carbon", "var", "year", "merch_carbon_removed", "merch_carbon_stored", "cedr_bf", "cedr_hrv", "ch_cf", "ch_hw", "ch_tpa", "cut_type", "df_bf", "df_hrv", "es_btl", "firehzd", "hw_bf", "hw_hrv", "lg_cf", "lg_hw", "lg_tpa", "lp_btl", "mnconbf", "mnconhrv", "mnhw_bf", "mnhw_hrv", "nsodis", "nsofrg", "nsonest", "pine_bf", "pine_hrv", "pp_btl", "sm_cf", "sm_hw", "sm_tpa", "spprich", "sppsimp", "sprc_bf", "sprc_hrv", "wj_bf", "wj_hrv", "ww_bf", "ww_hrv", "after_ba", "after_merch_bdft", "after_merch_ft3", "after_total_ft3", "after_tpa", "age", "removed_merch_bdft", "removed_merch_ft3", "removed_total_ft3", "removed_tpa", "start_ba", "start_merch_bdft", "start_merch_ft3", "start_total_ft3", "start_tpa") 
+    FROM '/usr/local/apps/land_owner_tools/lot/fixtures/try_batch3/fvsaggregate_batch3.tsv'
+    WITH NULL AS '';
 
-# Rerun impute_nearest_neighbor task on all existing stands
-for stand in Stand.objects.all():   #  or filter(...):
-    stand.cond_id = None
-    stand.save()
+   -- Note COPY <<line number>> and compare to counts above
 
-# Wait for all stand.cond_id to be reimputed. 
-Stand.objects.filter(cond_id=None).count()  # should match before count
+* refresh indicies
+    REINDEX TABLE trees_fvsaggregate;
+    CLUSTER trees_fvsaggregate USING idx_trees_fvsaggregate_cond;
+    VACUUM ANALYZE;
 
-# Rerun scenarios IF necessary
-for scenario in Scenario.objects.all():
-    print "-" * 80
-    print scenario, scenario.user, scenario.name
-    try:
-        fake_scenariostands(scenario)
-        scenario.run()
-    except ScenarioNotRunnable:
-        pass
-```
+* refresh condvarlookup
+
+    DELETE FROM trees_conditionvariantlookup;
+
+    INSERT INTO trees_conditionvariantlookup(cond_id, variant_code)
+      SELECT cond as cond_id, var as variant_code
+      FROM trees_fvsaggregate
+      GROUP BY cond, var
+
+* refresh indicies
+    REINDEX TABLE trees_conditionvariantlookup;
+    VACUUM ANALYZE;
+
+* check_integrity
+
+    python manage.py check_integrity
+
+* Data migration
+
+    python manage.py clear_cache
+    python manage.py shell
+
+* In the django python shell...
+
+    from trees.models import Scenario, Stand, ScenarioNotRunnable
+    from trees.utils import fake_scenariostands
+
+    # how many don't currently have cond_ids
+    missing_before = [x.id for x in Stand.objects.filter(cond_id=None)]
+    print len(missing_before)
+
+    # Rerun impute_nearest_neighbor task on all existing stands
+    for stand in Stand.objects.all():   #  or filter(...):
+        stand.cond_id = None
+        stand.save()
+
+    # Wait for all stand.cond_id to be reimputed. 
+    Stand.objects.filter(cond_id=None).exclude(id__in=missing_before).count()  # should be zero, if not still working or failure
+
+    # investigate failures and fix
+    for stand in Stand.objects.filter(cond_id=None).exclude(id__in=missing_before):
+        print "--------------------------------"
+        print stand, stand.user.username
+        try:
+            stand.get_cond_id()
+        except Exception as e:
+            print e
+
+    # Rerun scenarios IF necessary
+    for scenario in Scenario.objects.all():
+        print "-" * 80
+        print scenario, scenario.user, scenario.name
+        try:
+            fake_scenariostands(scenario)
+            scenario.run()
+        except ScenarioNotRunnable:
+            print "\tNOT RUNNABLE"
+
+* **TODO** Create fixtures and upload to server
 
 For dev machines where you want a smaller chunk of test data, use the `import_data` management command then follow the appropriate migration procedures.
