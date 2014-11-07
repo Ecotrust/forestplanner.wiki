@@ -1,5 +1,4 @@
-# User Stories
-* [[ Product Backlog ]]
+# [[ User Stories ]]
 
 # Docs
 
