@@ -14,5 +14,6 @@ As a land owner, I want to **recieve group aggregation requests** via email and 
 
 As a land owner who is a member of a carbon aggregation group, I want to **select scenarios to share with the carbon group manager** - a single baseline (npv) scenario and a single proposal scenario, both of which will be shared read-only.
 
+# Completed
 
 # Backlog
