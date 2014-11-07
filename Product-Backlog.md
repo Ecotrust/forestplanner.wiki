@@ -1,6 +1,6 @@
 This page defines the user stories that may one day make it into the Forest Planner.
 
-# User stories
+# Alpha release
 
 As a site administrator, I want to deploy the latest changes to a private **staging server** in order to keep the production server stable as new features are being developed for CIG.
 
@@ -14,3 +14,5 @@ As a land owner, I want to **recieve group aggregation requests** via email and 
 
 As a land owner who is a member of a carbon aggregation group, I want to **select scenarios to share with the carbon group manager** - a single baseline (npv) scenario and a single proposal scenario, both of which will be shared read-only.
 
+
+# Backlog
