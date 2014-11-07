@@ -1,6 +1,6 @@
 This page defines the user stories that may one day make it into the Forest Planner.
 
-# CIG release 2014
+# v1.1
 
 As a site administrator, I want to deploy the latest changes to a private **staging server** in order to keep the production server stable as new features are being developed for CIG.
 
