@@ -1,5 +1,7 @@
 # User Stories
-[[ User Stories ]]
+* [ Upcoming/Current ](https://github.com/Ecotrust/land_owner_tools/wiki/User-Stories#upcoming)
+* [ Completed ](https://github.com/Ecotrust/land_owner_tools/wiki/User-Stories#completed)
+* [ Backlog ](https://github.com/Ecotrust/land_owner_tools/wiki/User-Stories#backlog)
 
 # Docs
 
