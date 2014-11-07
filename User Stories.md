@@ -1,6 +1,6 @@
 This page defines the user stories that may one day make it into the Forest Planner.
 
-# v1.1
+# Upcoming
 
 As a site administrator, I want to deploy the latest changes to a private **staging server** in order to keep the production server stable as new features are being developed for CIG.
 
