@@ -14,6 +14,11 @@ Get the land_owner_tools repo, and fire up the virtual dev environment
  cd land_owner_tools/
  vagrant up
  fab dev init
+
+** If this breaks, it may be due to an ubuntu error that redirects /usr/local/venv to /usr/venv. Try this:
+     vagrant ssh
+     sudo ln -s /usr/local/venv /usr/venv
+
  fab dev create_superuser
  fab dev restart_services
 ```
