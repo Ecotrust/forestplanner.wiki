@@ -13,6 +13,11 @@ Get the land_owner_tools repo, and fire up the virtual dev environment
  git clone https://github.com/Ecotrust/land_owner_tools.git
  cd land_owner_tools/
  vagrant up
+```
+
+Then shell into the virtual machine for some quick fixes
+
+```
  vagrant ssh
 
  # wierd bug no. 1
@@ -22,7 +27,12 @@ Get the land_owner_tools repo, and fire up the virtual dev environment
  # Wierd bug no. 2
  # an ubuntu error that redirects /usr/local/venv to /usr/venv. Try this:
  sudo ln -s /usr/local/venv /usr/venv
+ 
+ exit
+```
 
+Back in the local project shell
+```
  fab dev init
  fab dev create_superuser
  fab dev restart_services
