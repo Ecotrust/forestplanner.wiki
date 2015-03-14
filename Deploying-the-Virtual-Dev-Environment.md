@@ -13,12 +13,17 @@ Get the land_owner_tools repo, and fire up the virtual dev environment
  git clone https://github.com/Ecotrust/land_owner_tools.git
  cd land_owner_tools/
  vagrant up
+ vagrant ssh
+
+ # wierd bug no. 1
+ # comment out the `from __future__ import unicode_literals` line in 
+ vi /usr/local/venv/lot/lib/python2.7/site-packages/allauth/socialaccount/south_migrations/0012_auto__chg_field_socialtoken_token_secret.py
+
+ # Wierd bug no. 2
+ # an ubuntu error that redirects /usr/local/venv to /usr/venv. Try this:
+ sudo ln -s /usr/local/venv /usr/venv
+
  fab dev init
-
-** If this breaks, it may be due to an ubuntu error that redirects /usr/local/venv to /usr/venv. Try this:
-     vagrant ssh
-     sudo ln -s /usr/local/venv /usr/venv
-
  fab dev create_superuser
  fab dev restart_services
 ```
