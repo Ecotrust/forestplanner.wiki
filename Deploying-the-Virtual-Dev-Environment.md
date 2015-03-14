@@ -53,12 +53,10 @@ sudo service supervisor start
 
 Finally, you must modify `server_name` to `localhost` in `/etc/nginx/sites-enabled/forestplanner`. After that `fab dev restart services`.
 
-Install cost model
+Install cost model (note: same process for harvest scheduler but that is not currently used)
 ```
 cd /usr/local/apps/cost_model
 sudo python setup.py develop 
-# install globally??? hard to install in venv ... error:None ... TODO
-# possible fix? https://github.com/pietern/hiredis-py/issues/2
 ```
 
 You should be able to access the following urls:
