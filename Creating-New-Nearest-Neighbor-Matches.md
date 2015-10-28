@@ -27,7 +27,7 @@ This document is intended to be a roadmap for future cases of creating a new set
     * Couldn't get field calculation to work as expected
   * Spatialite
 
-###Create 
+###Create Forest-Type/Previous-Nearest-Neighbor-Match Table
 * Table including:
   * User ID
   * Forest Type ID
