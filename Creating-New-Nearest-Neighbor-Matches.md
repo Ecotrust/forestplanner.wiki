@@ -1,14 +1,18 @@
 This document is intended to be a roadmap for future cases of creating a new set of plots to run nearest neighbor matches against.
 
 ## What you need:
-* a file containing point data for all conditions to be considered
-  * IDB
-  * FIA
+* a file containing LAT/LON point data for all conditions to be considered
+  * IDB v2.0
+  * PNW FIA DB 2011
   * etc...
-* buffered polygon data representing the variants to be considered
+* buffered polygon data representing the regional variants to be considered
+* a file containing summary data for the conditions, including:
+  * stand age
+  * LAT, LON
+  * \[fill in\]
 * Treelist data of the conditions, including
-  * age
-  * TPA
+  * species
+  * diameter (dbh)
   * \[fill in\]
 
 ## Steps:
@@ -16,7 +20,6 @@ This document is intended to be a roadmap for future cases of creating a new set
 * run an intersection query between the condition point-data and the buffered variant polygon data
 * required columns:
   * Condition ID
-  * Plot ID (?)
   * Latitude
   * Longitude
   * Variant ID
@@ -26,6 +29,7 @@ This document is intended to be a roadmap for future cases of creating a new set
   * QGIS
     * Couldn't get field calculation to work as expected
   * Spatialite
+  * geopandas (python package)
 
 ### Create Forest-Type/Previous-Nearest-Neighbor-Match Table
 * Table including:
@@ -33,7 +37,7 @@ This document is intended to be a roadmap for future cases of creating a new set
   * Forest Type ID
   * Existing NN match for the Forest Type
   * Variant
-* Format as input for "Matt's Query" (please fill this in with link to script)
+* Format as input for "Matt's Query" (https://github.com/Ecotrust/forestplanner/blob/9d7043e4520b7af885b16618fd2b781d6df5138d/lot/trees/plots.py)
 
 ### Loop Through Existing Matches
 * Current Nearest Neighbor matching code takes 1 Forest Type at a time.
@@ -43,7 +47,9 @@ This document is intended to be a roadmap for future cases of creating a new set
 ### Collect Desired Growth Candidate Coverage By Variant
 * Be sure that you pull enough candidates to represent each variant
 * Inputs:
+  * FP User Forest-Types/Previous-Nearest-Neighbor-Match Table
   * Condition-Variant Lookup CSV
-  * Forest-Type/Previous-Nearest-Neighbor-Match Table
+  * Condition Summary Table
+  * Treelist for all Conditions
 
 ### Run candidates through GYB
