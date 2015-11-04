@@ -39,10 +39,15 @@ This document is intended to be a roadmap for future cases of creating a new set
   * Variant
 * Format as input for "Matt's Query" (https://github.com/Ecotrust/forestplanner/blob/9d7043e4520b7af885b16618fd2b781d6df5138d/lot/trees/plots.py)
 
+### Replace TreeliveSummary and IdbSummary Tables With Updated Candidates
+* David creates CSVs
+* Ryan truncates old tables and loads in the new data
+
 ### Loop Through Existing Matches
 * Current Nearest Neighbor matching code takes 1 Forest Type at a time.
-* Wrap it in a loop to run once per each user-defined Forest Type
+* Wrap it in a loop to run once per each user-defined Forest Type/Stand info
 * Creates a list of "Growth Candidates"
+* output should be csv: each row is a user stand, after ID each column is prioritized list of top-10 candidate cond-ids
 
 ### Collect Desired Growth Candidate Coverage By Variant
 * Be sure that you pull enough candidates to represent each variant
