@@ -42,12 +42,14 @@ This document is intended to be a roadmap for future cases of creating a new set
 ### Replace TreeliveSummary and IdbSummary Tables With Updated Candidates
 * David creates CSVs
 * Ryan truncates old tables and loads in the new data
+  * script to populate treelive_summary
+  * script to populate condition variant lookup
 
 ### Loop Through Existing Matches
 * Current Nearest Neighbor matching code takes 1 Forest Type at a time.
 * Wrap it in a loop to run once per each user-defined Forest Type/Stand info
 * Creates a list of "Growth Candidates"
-* output should be csv: each row is a user stand, after ID each column is prioritized list of top-10 candidate cond-ids
+* output should be csv: each row is a user stand, variant, forest type, one of the matching ids found, and the rank (i.e. 1-10) of that match
 
 ### Collect Desired Growth Candidate Coverage By Variant
 * Be sure that you pull enough candidates to represent each variant
