@@ -43,7 +43,13 @@ This document is intended to be a roadmap for future cases of creating a new set
 * David creates CSVs
 * Ryan truncates old tables and loads in the new data
   * script to populate treelive_summary
+    * Workhorse: lot/load_new_conditions.py (does both Treelive & CVLookup)
+    * Run it from: lot/scripts/load_treelive.sh
+      * Process gradually sucks up all memory and slows to a crawl. This wrapper script will restart it when it slows down too much.
+      * This script does not like being executable in Vagrant Shared Folders. Feel free to copy it to /tmp and run it from there.
   * script to populate condition variant lookup
+    * lot/load_new_conditions.py (uncomment correct lines)
+
 
 ### Loop Through Existing Matches
 * Current Nearest Neighbor matching code takes 1 Forest Type at a time.
