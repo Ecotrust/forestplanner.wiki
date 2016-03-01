@@ -27,7 +27,7 @@ _Loosely-organized documentation on the structure of the code, decisions that we
 
  * Note: Most deployment docs are in private documents (ie GDocs)
  * [[Backup and Restore the Production Database]]
- * [[Deploying the Virtual Dev Environment]]
+ * [[Setting Up a Local or Deploying the Virtual Dev Environment]]
  * [[Deployment ideas]]
  * [[TODO]]
 
