@@ -5,7 +5,15 @@ Install vagrant, virtualbox and pip. On Linux:
  sudo pip install fabric
 ```
 
-Get the land_owner_tools repo, and fire up the virtual dev environment
+Get the land_owner_tools repo, and fire up the virtual dev environment. All of the following repos should be added under a parent directory (ie. forestplanner). A sample directory structure can be seen below.
+```
+-- forestplanner
+  -- madrona
+  -- cost_model
+  -- harvest-scheduler
+  -- land_owner_tools
+```
+Clone the following repos using the commands below and run vagrant up within your land_owner_tools directory:
 ```
  git clone https://github.com/Ecotrust/madrona.git
  git clone https://github.com/Ecotrust/cost_model.git
@@ -15,16 +23,38 @@ Get the land_owner_tools repo, and fire up the virtual dev environment
  vagrant up
 ```
 
-Then shell into the virtual machine for some quick fixes
+Make sure you have the correct dependencies for the project. Of note, some of the python modules that are used for Forest Planner require older versions (potentially due to incompatibilities in recent upgrades). You can view the _requirements_frozen.txt_ file to see what one user has used as his/her own sytem. Make the necessary changes to versioning within your local requirements.txt. It is not necessary to add all that is listed in _requirements_frozen.txt_ - as they will be added as dependencies of other modules.  
+
+One module that may need that is missing from both _requirements.txt_ and _requirements_frozen.txt_ is _django-redis-cache_. If so, you'll need to modify your _settings.py_
+```
+"BACKEND": "redis_cache.RedisCache",
+"LOCATION": "127.0.0.1:6379",
+```
+
+When running Forest Planner locally, comment out madrona in _requirements.txt_. You'll then need to run _setup.py_ within your VM.
 
 ```
- vagrant ssh
+vagrant ssh
+source /usr/local/venv/lot/bin/activate
+cd /usr/local/src/madrona
+sudo python setup.py develop
+```
 
- # wierd bug no. 1
+While still in your VM, you'll need to run your _requirements.txt_ file using pip prior to addressing the first bug below.
+
+```
+cd /usr/local/apps/land_owner_tools
+pip install -r requirements.txt
+```
+
+Then address these quick fixes:
+
+```
+ # weird bug no. 1
  # comment out the `from __future__ import unicode_literals` line in 
  vi /usr/local/venv/lot/lib/python2.7/site-packages/allauth/socialaccount/south_migrations/0012_auto__chg_field_socialtoken_token_secret.py
 
- # Wierd bug no. 2
+ # weird bug no. 2
  # an ubuntu error that redirects /usr/local/venv to /usr/venv. Try this:
  sudo ln -s /usr/local/venv /usr/venv
  
@@ -36,6 +66,12 @@ Back in the local project shell
  fab dev init
  fab dev create_superuser
  fab dev restart_services
+```
+
+If you receive an ssh authentication error, add the following to your _fabfile.py_ on line 10 and rerun the commands above. Your password will be `vagrant`
+
+```
+env.disable_known_hosts = True
 ```
 
 Only two things are missing now:
