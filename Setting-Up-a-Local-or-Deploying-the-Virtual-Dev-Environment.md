@@ -87,7 +87,12 @@ sudo rm /var/run/supervisor.sock
 sudo service supervisor start
 ```
 
-Finally, you must modify `server_name` to `localhost` in `/etc/nginx/sites-enabled/forestplanner` and comment out the section creating a permanent rewrite to 'forestplanner.ecotrust.org'. After that `fab dev restart_services`.
+You then must modify `server_name` to `localhost` and comment out the section creating a permanent rewrite to 'forestplanner.ecotrust.org'. 
+```
+sudo vi /etc/nginx/sites-enabled/forestplanner
+```
+
+After that `fab dev restart_services`.
 
 Install cost model (note: same process for harvest scheduler but that is not currently used)
 ```
