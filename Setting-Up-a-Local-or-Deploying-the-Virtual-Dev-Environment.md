@@ -25,7 +25,7 @@ Clone the following repos using the commands below and run vagrant up within you
 
 Make sure you have the correct dependencies for the project. Of note, some of the python modules that are used for Forest Planner require older versions (potentially due to incompatibilities in recent upgrades). You can view the _requirements_frozen.txt_ file to see what one user has used as his/her own sytem. Make the necessary changes to versioning within your local requirements.txt. It is not necessary to add all that is listed in _requirements_frozen.txt_ - as they will be added as dependencies of other modules.  
 
-One module that may need that is missing from both _requirements.txt_ and _requirements_frozen.txt_ is _django-redis-cache_. If so, you'll need to modify your _settings.py_
+One module that you may need that is missing from both _requirements.txt_ and _requirements_frozen.txt_ is _django-redis-cache_. If so, you'll need to modify your _settings.py_ and your _requirements.txt_ file.
 ```
 "BACKEND": "redis_cache.RedisCache",
 "LOCATION": "127.0.0.1:6379",
