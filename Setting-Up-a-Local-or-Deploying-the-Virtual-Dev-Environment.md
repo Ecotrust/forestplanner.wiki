@@ -31,7 +31,7 @@ One module that you may need that is missing from both _requirements.txt_ and _r
 "LOCATION": "127.0.0.1:6379",
 ```
 
-When running Forest Planner locally, comment out madrona in _requirements.txt_. Furthermore, add Django==1.4.5 to madrona's _requirements.txt_. It currently will install the latest version of Django, which won't work. You'll then need to run _setup.py_ within your VM.
+When running Forest Planner locally, comment out madrona in _requirements.txt_. Furthermore, add _Django==1.4.5_ to madrona's _requirements.txt_. It currently will install the latest version of Django, which won't work. You'll then need to run _setup.py_ within your VM.
 
 ```
 vagrant ssh
