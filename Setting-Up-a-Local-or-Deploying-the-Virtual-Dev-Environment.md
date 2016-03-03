@@ -61,14 +61,14 @@ Then address these quick fixes:
  exit
 ```
 
-Back in the local project shell
+Back in the local project shell. If you receive an ssh authentication error - see the step below this one.
 ```
  fab dev init
  fab dev create_superuser
  fab dev restart_services
 ```
 
-If you receive an ssh authentication error, add the following to your _fabfile.py_ on line 10 and rerun the commands above. Your password will be `vagrant`
+For an ssh authentication error, add the following to your _fabfile.py_ on line 10 and rerun the commands above. Your password will be `vagrant`
 
 ```
 env.disable_known_hosts = True
